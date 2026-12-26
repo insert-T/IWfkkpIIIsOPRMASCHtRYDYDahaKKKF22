@@ -1,0 +1,213 @@
+[Error  :   BepInEx] Unable to start Unity log writer
+[Message:   BepInEx] BepInEx 5.4.23.4 - REPO (18.11.2026 14:51:17)
+[Info   :   BepInEx] Running under Unity v6000.3.28.4218392
+[Info   :   BepInEx] CLR runtime version: 4.0.30319.42000
+[Info   :   BepInEx] Supports SRE: True
+[Info   :   BepInEx] System platform: Bits64, Windows
+[Message:   BepInEx] Preloader started
+[Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.Preloader 5.4.23.4]
+[Info   :   BepInEx] 1 patcher plugin loaded
+[Info   :   BepInEx] Patching [UnityEngine.CoreModule] with [BepInEx.Chainloader]
+[Message:   BepInEx] Preloader finished
+[Message:   BepInEx] Chainloader ready
+[Message:   BepInEx] Chainloader started
+[Info   :   BepInEx] 1 plugin to load
+[Info   :   BepInEx] Loading [Insightware 1.0]
+[Info   :Insightware] SCC - Loaded v2.0
+[Info   : Unity Log] [NoAggro] hook report:
+  Enemy.SetChaseTarget: patched (1 params)
+  EnemyVision.VisionTrigger: patched (4 params)
+  SemiFunc.EnemyInvestigate: patched (3 params)
+  Enemy.SetChaseTimer: patched (0 params)
+  SemiFunc.PlayerCausingRuckus: patched (1 params)
+  SemiFunc.PlayerCausingRuckusHost: patched (1 params)
+[NoAggro] candidate methods in game types:
+  Enemy.DisableChase(Single time) : Void
+  Enemy.SetChaseTimer() : Void
+  Enemy.CheckChase() : Boolean
+  Enemy.SetChaseTarget(PlayerAvatar playerAvatar) : Void
+  Enemy.PlayerAdded(Int32 photonID) : Void
+  Enemy.PlayerRemoved(Int32 photonID) : Void
+  EnemyVision.PlayerAdded(Int32 photonID) : Void
+  EnemyVision.PlayerRemoved(Int32 photonID) : Void
+  EnemyVision.Vision() : IEnumerator
+  EnemyVision.PhysObjectVisionHitsGet(Single _radius) : Int32
+  EnemyVision.VisionRayHitsGet(Vector3 _direction, Single _distance) : Int32
+  EnemyVision.VisionTrigger(Int32 playerID, PlayerAvatar player, Boolean culled, Boolean playerNear) : Void
+  EnemyVision.DisableVision(Single time) : Void
+  EnemyVision.VisionDot(Vector3 _direction) : Single
+  EnemyVision.OverridePlanarVision(Vector3 _forward, Single _time) : Void
+  EnemyParent.PlayerCloseLogic() : IEnumerator
+  EnemyParent.PlayerCloseCheck() : Void
+  SemiFunc.EnemyDirectorEndingHeadToPlayers() : Boolean
+  SemiFunc.PlayerGetFromSteamID(String _steamID) : PlayerAvatar
+  SemiFunc.PlayerGetFaceEyeTransform(PlayerAvatar _player) : Transform
+  SemiFunc.PlayerGetObservedPosition() : Vector3
+  SemiFunc.PlayerGetFromName(String _name) : PlayerAvatar
+  SemiFunc.PlayerGetColorMain(PlayerAvatar _player) : Color
+  SemiFunc.PlayerDronesDeactivate(PlayerAvatar _player) : Void
+  SemiFunc.EnemyInvestigate(Vector3 position, Single range, Boolean pathfindOnly) : Void
+  SemiFunc.MainMenuIsSingleplayer() : Boolean
+  SemiFunc.MenuActionSingleplayerGame(String saveFileName, List`1 saveFileBackups) : Void
+  SemiFunc.MainMenuIsMultiplayer() : Boolean
+  SemiFunc.MainMenuSetSingleplayer() : Void
+  SemiFunc.MainMenuSetMultiplayer() : Void
+  SemiFunc.PlayerGetAllPlayerAvatarWithinRange(Single range, Vector3 position, Boolean doRaycastCheck, LayerMask layerMask) : List`1
+  SemiFunc.PlayerGetAllPlayerAvatarWithinRangeAndVision(Single range, Vector3 position, PhysGrabObject _thisPhysGrabObject) : List`1
+  SemiFunc.PlayerGetNearestPlayerAvatarWithinRange(Single range, Vector3 position, Boolean doRaycastCheck, LayerMask layerMask) : PlayerAvatar
+  SemiFunc.PlayerGetLocal() : PlayerAvatar
+  SemiFunc.PlayerLocalDistance(Vector3 position) : Single
+  SemiFunc.PlayerNearestDistance(Vector3 position) : Single
+  SemiFunc.PlayerNearestLineDistance(Vector3 lineStart, Vector3 lineEnd) : Single
+  SemiFunc.PlayerGetNearestLineDistance(Vector3 lineStart, Vector3 lineEnd) : PlayerAvatar
+  SemiFunc.PlayerVisionCheck(Vector3 _position, Single _range, PlayerAvatar _player, Boolean _previouslySeen) : Boolean
+  SemiFunc.PlayerVisionCheckPosition(Vector3 _startPosition, Vector3 _endPosition, Single _range, PlayerAvatar _player, Boolean _previouslySeen) : Boolean
+  SemiFunc.PlayerEyesOverride(PlayerAvatar _player, Vector3 _position, Single _time, GameObject _obj) : Void
+  SemiFunc.PlayerEyesOverrideSoft(Vector3 _position, Single _time, GameObject _obj, Single _radius) : Void
+  SemiFunc.PlayerGetNearestTransformWithinRange(Single range, Vector3 position, Boolean doRaycastCheck, LayerMask layerMask) : Transform
+  SemiFunc.PlayerGetAll() : List`1
+  SemiFunc.PlayersAllInTruck() : Boolean
+  SemiFunc.LevelPointsGetClosestToPlayer() : LevelPoint
+  SemiFunc.LevelPointsGetClosestToLocalPlayer() : LevelPoint
+  SemiFunc.LevelPointsGetVisiblePointsBehindPlayers(Single _eyeHeight, Single _maxDistance, Single _behindDotThreshold, PlayerAvatar _specificPlayer) : List`1
+  SemiFunc.LevelPointsGetAllCloseToPlayers() : List`1
+  SemiFunc.LevelPointsGetInPlayerRooms() : List`1
+  SemiFunc.LevelPointsGetPlayerDistance(Vector3 _position, Single _minDistance, Single _maxDistance, Boolean _startRoomOnly) : List`1
+  SemiFunc.LevelPointGetPlayerDistance(Vector3 _position, Single _minDistance, Single _maxDistance, Boolean _startRoomOnly) : LevelPoint
+  SemiFunc.LevelPointGetFurthestFromPlayer(Vector3 _position, Single _minDistance) : LevelPoint
+  SemiFunc.IsMasterClientOrSingleplayer() : Boolean
+  SemiFunc.IsMultiplayer() : Boolean
+  SemiFunc.LocalPlayerOverlapCheck(Single range, Vector3 position, Boolean doRaycastCheck) : Boolean
+  SemiFunc.LevelPointInTargetRoomGet(RoomVolumeCheck _target, Single _minDistance, Single _maxDistance, LevelPoint ignorePoint) : LevelPoint
+  SemiFunc.PlayerGetList() : List`1
+  SemiFunc.PhotonViewIDPlayerAvatarLocal() : Int32
+  SemiFunc.PhysGrabObjectGetPlayerAvatarsGrabbing(PhysGrabObject physGrabObject) : List`1
+  SemiFunc.LightManagerSetCullTargetTransform(Transform target) : Void
+  SemiFunc.MenuSelectionBoxTargetSet(MenuPage parentPage, RectTransform rectTransform, Vector2 customOffset, Vector2 customScale) : Void
+  SemiFunc.PlayerCameraRevisionAdvance() : Void
+  SemiFunc.PlayerCameraRevisionImpulse() : Void
+  SemiFunc.PlayerCameraStateReceive(PlayerAvatar _player, PhotonMessageInfo _info, Vector3 _position) : Void
+  SemiFunc.PlayerCameraStateAgeGet(PlayerAvatar _player, Single& _age) : Boolean
+  SemiFunc.PlayerNetworkMovementSpeedGet(PlayerAvatar _player, Single& _speed) : Boolean
+  SemiFunc.PlayerCameraInterestMarginGet(PlayerAvatar _player, Single& _margin) : Boolean
+  SemiFunc.PlayerCameraRemoteRevisionImpulse() : Void
+  SemiFunc.PlayerCameraRevisionChanged(Int32& _revision) : Boolean
+  SemiFunc.PlayerCameraPositionOverride(Transform _cameraPosition, Single _time) : Void
+  SemiFunc.PlayerCameraAnyTransitionStart(PlayerAvatar _player, Object _owner, Vector3 _position, Single _time, Int32 _transitionSource, Int32 _transitionRevision) : Void
+  SemiFunc.PlayerCameraAnyTransitionSet(PlayerAvatar _player, Object _owner, Vector3 _position, Single _time, Int32 _transitionSource, Int32 _transitionRevision) : Void
+  SemiFunc.PlayerCameraAnyTransitionReady(PlayerAvatar _player, Int32 _transitionSource, Int32 _transitionRevision, Vector3 _position, Single _visibilityDistance) : Void
+  SemiFunc.PlayerCameraTransitionRefresh() : Void
+  SemiFunc.PlayerCameraTransitionReady(PlayerCameraTransitionView _view) : Boolean
+  SemiFunc.PlayerCameraTransitionActive() : Boolean
+  SemiFunc.PlayerCameraTransitionPending() : Boolean
+  SemiFunc.PlayerCameraViewValid(Vector3 _position, Single _visibilityDistance) : Boolean
+  SemiFunc.PlayerCameraDeathPotentialViewGet(PlayerAvatar _player, Vector3& _position, Single& _visibilityDistance) : Boolean
+  SemiFunc.PlayerCameraDeathPotentialViewContains(PlayerAvatar _player, Vector3 _position, Single _margin) : Boolean
+  SemiFunc.PlayerCameraLocalRefresh(Boolean _force) : Void
+  SemiFunc.PlayerCameraVisibilityRefresh() : Void
+  SemiFunc.PlayerCameraVisibilityOverride(Single _fieldOfView, Single _depth) : Void
+  SemiFunc.PlayerCameraRemoteRefresh() : Void
+  SemiFunc.PlayerCameraOwnersComplete(HashSet`1 _owners) : Boolean
+  SemiFunc.PlayerCameraViewContains(Vector3 _position, Vector3 _cameraPosition, Single _visibilityDistance, Single _margin) : Boolean
+  SemiFunc.PlayerCameraLocalGet(Camera& _camera) : Boolean
+  SemiFunc.InPlayerCameraLocalFrustum(Camera _camera, Vector3 _position, Single _maxDistance) : Boolean
+  SemiFunc.PlayerCameraLocalViewGet(Vector3& _position, Single& _visibilityDistance) : Boolean
+  SemiFunc.InPlayerCameraLocal(Vector3 _position, Single _margin) : Boolean
+  SemiFunc.InPlayerCameraAny(Vector3 _position, Single _margin) : Boolean
+  SemiFunc.LocalPlayerOverrideEnergyUnlimited() : Void
+  SemiFunc.LayerMaskGetVisionObstruct() : LayerMask
+  SemiFunc.LayerMaskGetPlayersAndPhysObjects() : LayerMask
+  SemiFunc.StatGetItemsPurchased(String itemName) : Int32
+  SemiFunc.PlayerAvatarGetFromPhotonID(Int32 photonID) : PlayerAvatar
+  SemiFunc.PlayerAvatarGetFromPhotonPlayer(Player photonPlayer) : PlayerAvatar
+  SemiFunc.PlayerVoiceChatGetFromPhotonPlayer(Player photonPlayer) : PlayerVoiceChat
+  SemiFunc.PlayerAvatarGetFromSteamID(String _steamID) : PlayerAvatar
+  SemiFunc.PlayerAvatarGetFromSteamIDshort(Int32 _steamIDshort) : PlayerAvatar
+  SemiFunc.PlayerAvatarLocal() : PlayerAvatar
+  SemiFunc.PlayerGetName(PlayerAvatar player) : String
+  SemiFunc.PlayerGetSteamID(PlayerAvatar player) : String
+  SemiFunc.PlayerCausingRuckus(PlayerAvatar _player) : Void
+  SemiFunc.PlayerCausingRuckusHost(PlayerAvatar _player) : Void
+  SemiFunc.PlayerDamagingPlayer(PlayerAvatar _attacker, PlayerAvatar _victim, Int32 _damage, Boolean _tumbled, Boolean _killed, Boolean _forceRuckus) : Void
+  SemiFunc.PlayerDamagingPlayerHost(PlayerAvatar _attacker, PlayerAvatar _victim, Int32 _damage, Boolean _tumbled, Boolean _killed, Boolean _forceRuckus) : Void
+  SemiFunc.PlayerCarryThrust(PlayerAvatar _carrier, PlayerAvatar _victim) : Void
+  SemiFunc.PlayerCarryThrustHost(PlayerAvatar _carrier, PlayerAvatar _victim) : Void
+  SemiFunc.PlayerShopKeeperShotGunHost(PlayerAvatar _shooter) : Void
+  SemiFunc.PlayerShopKeeperExplosiveHost(PlayerAvatar _player) : Void
+  SemiFunc.PlayerShopKeeperMineActivatedHost(PlayerAvatar _player) : Void
+  SemiFunc.PlayerShopKeeperExplosionDetonatedHost(PlayerAvatar _player) : Void
+  SemiFunc.PlayerShopKeeperStaffCastHost(PlayerAvatar _player) : Void
+  SemiFunc.PlayerShopKeeperMeleePhysHitHost(PlayerAvatar _player) : Void
+  SemiFunc.PlayerShopKeeperDriftingHost(PlayerAvatar _driver) : Void
+  SemiFunc.PlayerShopKeeperLaserTickHost(PlayerAvatar _player) : Void
+  SemiFunc.PlayerShopKeeperPhysObjectHitPlayerHost(PlayerAvatar _attacker, PlayerAvatar _victim, Int32 _damage, Boolean _killed) : Void
+  SemiFunc.PlayerVehicleImpactHitPlayerHost(PlayerAvatar _driver, PlayerAvatar _victim) : Void
+
+[Message:   BepInEx] Chainloader startup complete
+[Info   : Unity Log] Odin Serializer ArchitectureInfo initialization with defaults (all unaligned read/writes disabled).
+[Info   : Unity Log] Odin Serializer detected whitelisted runtime platform WindowsPlayer and memory read test succeeded; enabling all unaligned memory read/writes.
+[Info   : Unity Log] Unity - Installation ID: 4c3dc5f6-dc74-4f24-f82a-00b4ddb5f215
+[Info   : Unity Log] Steam - App ID: 3241660
+[Info   : Unity Log] Steam - User ID: 76561198162109259
+[Info   : Unity Log] VERSION: v0.5.4
+[Info   : Unity Log] [GameCompat] all reflected members found.
+[Info   :Insightware] Insightware menu initialized in scene Main. Press Insert to toggle.
+[Info   : Unity Log] Commands Loaded (Chat): 8
+[Info   : Unity Log] Commands Loaded (Debug): 26
+[Info   : Unity Log] [MetaSave] MetaSave.es3 found
+[Info   : Unity Log] [Input Manager] Input layout switched from [] to [00000419].
+[Info   : Unity Log] Unity - Player ID: 0sCS7UcUqWJacleMtvSD4FBUvtM2
+[Info   : Unity Log] [CosmeticCompat] assets=557 typeAssets=33
+  asset type: CosmeticAsset
+  image members: 1 icon | nested: 2
+  asset members:
+    field status:Status
+    field assetName:String
+    field type:CosmeticType
+    field rarity:Rarity
+    field prefab:PrefabRef
+    field customTypeList:List`1
+    field tintable:Boolean
+    field defaultColor:SemiColor
+    field icon:Sprite
+    field iconRef:AssetReferenceSprite
+    field assetId:String
+    method GenerateIcon(0)->Sprite
+    method GenerateIconAsync(1)->Task`1
+    method PrepareIcon(1)->Void
+  icons resolved straight from assets: 60/60
+  raw icon = Sprite
+  disk icons indexed: 2
+  root C:/Users/Dima/AppData/LocalLow/semiwork/REPO\Cache (exists)
+  root C:/Users/Dima/AppData/LocalLow/semiwork/REPO\Icons (missing)
+  root C:/Temp/semiwork/REPO (exists)
+  sample indexed files:
+    C:/Users/Dima/AppData/LocalLow/semiwork/REPO\Cache\Icons\CosmeticsPresets\2.png
+    C:/Users/Dima/AppData/LocalLow/semiwork/REPO\Cache\Icons\Items\item leaf blower.png
+  sample catalog entries (name | normalized key):
+    Broken | unity=Cosmetic - Head Bottom Mesh - Broken | key=cosmeticheadbottommeshbroken
+    Burger | unity=Cosmetic - Head Bottom Mesh - Burger | key=cosmeticheadbottommeshburger
+    Cheese Semibot | unity=Cosmetic - Head Bottom Mesh - Cheese Semibot | key=cosmeticheadbottommeshcheesesemibot
+    Golden Semibot | unity=Cosmetic - Head Bottom Mesh - Golden Semibot | key=cosmeticheadbottommeshgoldensemibot
+    Internals | unity=Cosmetic - Head Bottom Mesh - Internals | key=cosmeticheadbottommeshinternals
+    Monkey | unity=Cosmetic - Head Bottom Mesh - Monkey | key=cosmeticheadbottommeshmonkey
+  folders under persistentDataPath:
+    Cache
+      Icons
+    saves
+      REPO_SAVE_2026_12_22_14_47_43
+    Unity
+      93f4c1f5-e645-4c08-a819-73c19a5daead
+      ShaderVariantAnalytics
+  PNG loader: ok
+[Warning: Unity Log] [Perf] cosmetic catalog build (557 entries): 935,8 ms
+[Info   : Unity Log] [RemoteConfig] New settings loaded this session; update values accordingly.
+[Info   : Unity Log] [NameSpoof] Fake ping serialization hooks installed.
+[Info   : Unity Log] [NameSpoof] Fake ping local display hook installed.
+[Info   : Unity Log] [NameSpoof] AddToStatsManager hook installed.
+[Info   : Unity Log] [NameSpoof] AddToStatsManagerRPC hook installed.
+[Info   : Unity Log] SCC - Passed
+[Info   : Unity Log] leaving photon
+[Info   : Unity Log] Steam: Leaving lobby...
+[Info   : Unity Log] Leave to Main Menu
+[Info   : Unity Log] [InputManager] Switch to UI Inputs
