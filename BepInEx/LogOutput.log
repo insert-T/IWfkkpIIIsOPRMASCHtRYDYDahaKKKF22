@@ -156,7 +156,6 @@
 [Info   : Unity Log] Commands Loaded (Debug): 26
 [Info   : Unity Log] [MetaSave] MetaSave.es3 found
 [Info   : Unity Log] [Input Manager] Input layout switched from [] to [00000419].
-[Info   : Unity Log] Unity - Player ID: 0sCS7UcUqWJacleMtvSD4FBUvtM2
 [Info   : Unity Log] [CosmeticCompat] assets=557 typeAssets=33
   asset type: CosmeticAsset
   image members: 1 icon | nested: 2
@@ -200,13 +199,14 @@
       93f4c1f5-e645-4c08-a819-73c19a5daead
       ShaderVariantAnalytics
   PNG loader: ok
-[Warning: Unity Log] [Perf] cosmetic catalog build (557 entries): 654,5 ms
-[Info   : Unity Log] [RemoteConfig] New settings loaded this session; update values accordingly.
+[Warning: Unity Log] [Perf] cosmetic catalog build (557 entries): 637,8 ms
+[Info   : Unity Log] Unity - Player ID: 0sCS7UcUqWJacleMtvSD4FBUvtM2
 [Info   : Unity Log] [NameSpoof] Fake ping serialization hooks installed.
 [Info   : Unity Log] [NameSpoof] Fake ping local display hook installed.
 [Info   : Unity Log] [NameSpoof] AddToStatsManager hook installed.
 [Info   : Unity Log] [NameSpoof] AddToStatsManagerRPC hook installed.
 [Info   : Unity Log] SCC - Passed
+[Info   : Unity Log] [RemoteConfig] New settings loaded this session; update values accordingly.
 [Info   : Unity Log] leaving photon
 [Info   : Unity Log] Steam: Leaving lobby...
 [Info   : Unity Log] Leave to Main Menu
@@ -217,6 +217,13 @@
 [Info   : Unity Log] Photon - AppId (Voice): dfc40a01-c3a4-4395-9707-b71118816d2b
 [Info   : Unity Log] Getting Steam Auth Ticket...
 [Info   : Unity Log] Disconnected from server for reason DisconnectByClientLogic
+[Info   : Unity Log] Cancelling Steam Auth Ticket...
+[Info   : Unity Log] Getting Steam Auth Ticket...
+[Info   : Unity Log] Photon - Set Region: 
+[Info   : Unity Log] Photon - Set Version: v0.5.4.net3
+[Info   : Unity Log] Photon - Set AppId
+[Info   : Unity Log] Photon - AppId (Realtime): 99515094-45b7-4c98-ab70-a448c548c83d
+[Info   : Unity Log] Photon - AppId (Voice): dfc40a01-c3a4-4395-9707-b71118816d2b
 [Info   : Unity Log] Photon - Set Region: 
 [Info   : Unity Log] Photon - Set Version: v0.5.4.net3
 [Info   : Unity Log] Photon - Set AppId
@@ -229,146 +236,51 @@
 [Info   : Unity Log] Cancelling Steam Auth Ticket...
 [Info   : Unity Log] Getting Steam Auth Ticket...
 [Info   : Unity Log] Connected to Master Server
-[Info   : Unity Log] I am joining or creating an open lobby.
-[Info   : Unity Log] Joined room: 1b777781-c427-4cff-a2a6-b44603ef41a9 eu
-[Info   : Unity Log] Game Mode: Multiplayer
-[Info   : Unity Log] NetworkConnect destroyed.
-[Info   : Unity Log] [2026-12-27T13:37:48] [Info] [LOGGER] [VoiceLogger] Disabling VoiceLogger duplicates at the scene root.
-[Warning: Unity Log] [2026-12-27T13:37:48] [Warning] [Recorder] [Voice(Clone)] Refreshing recording for Mic (MCHOSE V9 PRO)
-[Info   : Unity Log] I got the lobby id: 109775244689773627
-[Info   : Unity Log] Steam: Joining lobby...
-[Info   : Unity Log] Steam: Lobby entered with ID: 109775244689773627
-[Info   : Unity Log] Steam: Region: eu
-[Info   : Unity Log] [InputManager] Switch to UI Inputs
-[Info   : Unity Log] Player left room: WREZG (76561198673012902)
-[Info   : Unity Log] Steam: Lobby member left: WREZG (76561198673012902)
-[Warning: Unity Log] Received RPC "SpawnRPC" for viewID 5002 but this PhotonView does not exist! Was remote PV. Remote called. By: #01 'Vitya57' Maybe GO was destroyed but RPC not cleaned up.
-[Info   : Unity Log] Player entered room: Biru1 (76561198297150247)
-[Info   : Unity Log] Steam: Lobby member joined: Biru1 (76561198297150247)
-[Info   : Unity Log] leaving photon
-[Info   : Unity Log] Steam: Leaving lobby...
-[Info   : Unity Log] Cancelling Steam Auth Ticket...
-[Info   : Unity Log] Disconnected from server for reason DisconnectByClientLogic
-[Info   : Unity Log] Leave to Main Menu
-[Info   : Unity Log] [InputManager] Switch to Player Inputs
-[Info   : Unity Log] [InputManager] Switch to UI Inputs
-[Info   : Unity Log] Photon - Set Version: v0.5.4.net3
-[Info   : Unity Log] Photon - Set AppId
-[Info   : Unity Log] Photon - AppId (Realtime): 99515094-45b7-4c98-ab70-a448c548c83d
-[Info   : Unity Log] Photon - AppId (Voice): dfc40a01-c3a4-4395-9707-b71118816d2b
-[Info   : Unity Log] Getting Steam Auth Ticket...
-[Info   : Unity Log] Disconnected from server for reason DisconnectByClientLogic
-[Info   : Unity Log] Disconnected from server for reason DisconnectByClientLogic
-[Info   : Unity Log] Cancelling Steam Auth Ticket...
-[Info   : Unity Log] Getting Steam Auth Ticket...
-[Info   : Unity Log] Photon - Set Region: 
-[Info   : Unity Log] Photon - Set Version: v0.5.4.net3
-[Info   : Unity Log] Photon - Set AppId
-[Info   : Unity Log] Photon - AppId (Realtime): 99515094-45b7-4c98-ab70-a448c548c83d
-[Info   : Unity Log] Photon - AppId (Voice): dfc40a01-c3a4-4395-9707-b71118816d2b
-[Info   : Unity Log] [Input Manager] Input layout switched from [00000419] to [00000409].
-[Info   : Unity Log] [Input Manager] Input layout switched from [00000409] to [00000419].
-[Info   : Unity Log] Disconnected from server for reason DisconnectByClientLogic
-[Info   : Unity Log] Photon - Set Region: 
-[Info   : Unity Log] Photon - Set Version: v0.5.4.net3
-[Info   : Unity Log] Photon - Set AppId
-[Info   : Unity Log] Photon - AppId (Realtime): 99515094-45b7-4c98-ab70-a448c548c83d
-[Info   : Unity Log] Photon - AppId (Voice): dfc40a01-c3a4-4395-9707-b71118816d2b
-[Info   : Unity Log] [2026-12-27T13:38:29] [Info] [LOGGER] [VoiceLogger] Disabling VoiceLogger duplicates at the scene root.
-[Info   : Unity Log] PunVoiceClientLogic Awake
-[Info   : Unity Log] [InputManager] Switch to Player Inputs
-[Info   : Unity Log] Connect random.
-[Info   : Unity Log] Cancelling Steam Auth Ticket...
-[Info   : Unity Log] Getting Steam Auth Ticket...
-[Info   : Unity Log] Connected to Master Server
-[Info   : Unity Log] I am creating a custom open lobby named: Играем 
-[Info   : Unity Log] Created room successfully f39ecda1-2d04-45e2-ad06-d59dc297a140 eu
-[Info   : Unity Log] Joined room: f39ecda1-2d04-45e2-ad06-d59dc297a140 eu
+[Info   : Unity Log] I am creating a custom open lobby named: -00
+[Info   : Unity Log] Created room successfully 9ec19c93-4ce3-49a8-b5a3-5fa1c696fb17 eu
+[Info   : Unity Log] Joined room: 9ec19c93-4ce3-49a8-b5a3-5fa1c696fb17 eu
 [Info   : Unity Log] Created Open Room.
 [Info   : Unity Log] Game Mode: Multiplayer
 [Info   : Unity Log] NetworkConnect destroyed.
 [Info   : Unity Log] Steam: Hosting lobby...
-[Info   : Unity Log] [2026-12-27T13:38:33] [Info] [LOGGER] [VoiceLogger] Disabling VoiceLogger duplicates at the scene root.
-[Warning: Unity Log] [2026-12-27T13:38:33] [Warning] [Recorder] [Voice(Clone)] Refreshing recording for Mic (MCHOSE V9 PRO)
-[Info   : Unity Log] Steam: Lobby created with ID: 109775244689858226
-[Info   : Unity Log] Steam: Lobby entered with ID: 109775244689858226
+[Info   : Unity Log] [2026-12-27T18:23:20] [Info] [LOGGER] [VoiceLogger] Disabling VoiceLogger duplicates at the scene root.
+[Warning: Unity Log] [2026-12-27T18:23:20] [Warning] [Recorder] [Voice(Clone)] Refreshing recording for Mic (MCHOSE V9 PRO)
+[Info   : Unity Log] Steam: Lobby created with ID: 109775244724616827
+[Info   : Unity Log] Steam: Lobby entered with ID: 109775244724616827
 [Info   : Unity Log] Steam: Region: 
-[Info   : Unity Log] Created open lobby with ID: 109775244689858226
+[Info   : Unity Log] Created open lobby with ID: 109775244724616827
 [Info   : Unity Log] Steam: Setting lobby data...
 [Info   : Unity Log] Steam: Unlocking lobby...
 [Info   : Unity Log] [InputManager] Switch to UI Inputs
-[Info   : Unity Log] [Input Manager] Input layout switched from [00000419] to [00000409].
-[Info   : Unity Log] [Input Manager] Input layout switched from [00000409] to [00000419].
-[Info   : Unity Log] [NameSpoof] AddToStatsManagerRpcPrefix: name='Дракула' existingSteamID='76561198162109259'
-[Info   : Unity Log] [NameSpoof] PushPlayerName: 'Дракула' inRoom=True isMine=True
-[Info   : Unity Log] [NameSpoof] ApplyNameSpoof: 'Дракула' -> Sent to all players.
-[Info   : Unity Log] [NameSpoof] AddToStatsManagerRpcPrefix: name='Дракула' existingSteamID='76561198162109259'
-[Info   : Unity Log] [NameSpoof] PushPlayerName: 'Дракула' inRoom=True isMine=True
-[Info   : Unity Log] [NameSpoof] ApplyNameSpoof: 'Дракула' -> Sent to all players.
-[Info   : Unity Log] [NameSpoof] ApplyFakePingInput: 100 ms, enabled=False
-[Info   : Unity Log] Player entered room: khabiev.fanis (76561198589531394)
-[Info   : Unity Log] [NameSpoof] Fake ping is being sent: 11 ms.
-[Info   : Unity Log] Steam: Lobby member joined: khabiev.fanis (76561198589531394)
-[Info   : Unity Log] SCC - Pending | Passed: CP01, CP02 | NotRun: CP03, CP04, CP05, CP06, CP07, CP08
-[Info   : Unity Log] SCC - Passed
-[Info   : Unity Log] Player entered room: Red Bull (76561198757103499)
-[Info   : Unity Log] Steam: Lobby member joined: Red Bull (76561198757103499)
+[Info   : Unity Log] Steam: Lobby member joined: ТГК.exe (76561198841270779)
+[Info   : Unity Log] Player entered room: ТГК.exe (76561198841270779)
+[Info   : Unity Log] Steam: Lobby member joined: ТГК.exe (76561198841270779)
+[Info   : Unity Log] Steam: Lobby member left: ТГК.exe (76561198841270779)
 [Info   : Unity Log] Steam: Locking lobby...
 [Info   : Unity Log] [InputManager] Switch to Player Inputs
-[Info   : Unity Log] [NameSpoof] AddToStatsManagerPrefix: replaced initial RPC with 'Дракула' steamId='76561198162109259'
-[Warning: Unity Log] [Perf] draw tab 1: 27,2 ms
-[Info   : Unity Log] [Lobby] Lobby tab v3 (header strip / PARTICIPANTS) is active.
-[Warning: Unity Log] Setting linear velocity of a kinematic body is not supported.
-[Warning: Unity Log] Setting angular velocity of a kinematic body is not supported.
-[Warning: Unity Log] Setting linear velocity of a kinematic body is not supported.
-[Warning: Unity Log] Setting angular velocity of a kinematic body is not supported.
-[Warning: Unity Log] Setting linear velocity of a kinematic body is not supported.
-[Warning: Unity Log] Setting angular velocity of a kinematic body is not supported.
-[Warning: Unity Log] Setting linear velocity of a kinematic body is not supported.
-[Warning: Unity Log] Setting angular velocity of a kinematic body is not supported.
+[Info   : Unity Log] [LevelGen] TileGeneration prefix/postfix installed.
+[Info   : Unity Log] [LevelGen] ValuableDirector.SetupHost patched.
+[Info   : Unity Log] [LevelGen] ValuableDirector.SpawnValuable patched.
+[Warning: Unity Log] [Perf] draw tab 7: 425,5 ms
+[Warning: Unity Log] Event.Use() should not be called for events of type Layout
+[Warning: Unity Log] Event.Use() should not be called for events of type Layout
+[Warning: Unity Log] [IW] Liquid Glass blur is unavailable on the active render path. The menu remains usable; no simulated blur is being substituted.
 [Info   : Unity Log] SCC - Pending | Passed: CP01, CP02 | NotRun: CP03, CP04, CP05, CP06, CP07, CP08
 [Info   : Unity Log] SCC - Passed
-[Warning: Unity Log] [Perf] draw tab 7: 549,4 ms
+[Info   : Unity Log] Player left room: ТГК.exe (76561198841270779)
+[Warning: Unity Log] [2026-12-27T18:27:31] [Warning] [PunVoiceClient] [PunVoiceClient(Clone)] [PV] Remote voice #11 of player 2 not found when trying to remove
 [Info   : Unity Log] [InputManager] Switch to UI Inputs
 [Info   : Unity Log] [InputManager] Switch to Player Inputs
-[Info   : Unity Log] [NameSpoof] AddToStatsManagerPrefix: replaced initial RPC with 'Дракула' steamId='76561198162109259'
-[Warning: Unity Log] [Perf] draw tab 4: 482,3 ms
-[Info   : Unity Log] [Keycard] Start hook installed (spawn bypass active).
-[Error  : Unity Log] Illegal view ID:0 method: GrabStartedRPC GO:Shop Keycard(Clone)
-[Warning: Unity Log] Received RPC "GrabStartedRPC" for viewID 0 but this PhotonView does not exist! Was remote PV. Remote called. By: #01 'Дракула' Maybe GO was destroyed but RPC not cleaned up.
-[Error  : Unity Log] Illegal view ID:0 method: GrabEndedRPC GO:Shop Keycard(Clone)
-[Warning: Unity Log] Received RPC "GrabEndedRPC" for viewID 0 but this PhotonView does not exist! Was remote PV. Remote called. By: #01 'Дракула' Maybe GO was destroyed but RPC not cleaned up.
-[Warning: Unity Log] Setting linear velocity of a kinematic body is not supported.
-[Warning: Unity Log] Setting angular velocity of a kinematic body is not supported.
-[Warning: Unity Log] Setting linear velocity of a kinematic body is not supported.
-[Warning: Unity Log] Setting angular velocity of a kinematic body is not supported.
-[Warning: Unity Log] Event.Use() should not be called for events of type Layout
-[Warning: Unity Log] Event.Use() should not be called for events of type Layout
-[Info   : Unity Log] SCC - Pending | Passed: CP01, CP02 | NotRun: CP03, CP04, CP05, CP06, CP07, CP08
-[Info   : Unity Log] SCC - Passed
-[Warning: Unity Log] [IW] Liquid Glass blur is unavailable on the active render path. The menu remains usable; no simulated blur is being substituted.
-[Warning: Unity Log] Received RPC "EyeMaterialOverrideRPC" for viewID 2017 but this PhotonView does not exist! Was remote PV. Owner called. By: #02 'khabiev.fanis' Maybe GO was destroyed but RPC not cleaned up.
-[Info   : Unity Log] [NameSpoof] AddToStatsManagerPrefix: replaced initial RPC with 'Дракула' steamId='76561198162109259'
-[Info   : Unity Log] [NameSpoof] AddToStatsManagerPrefix: replaced initial RPC with 'Дракула' steamId='76561198162109259'
+[Info   : Unity Log] [InputManager] Switch to UI Inputs
+[Info   : Unity Log] [InputManager] Switch to Player Inputs
 [Info   : Unity Log] [InputManager] Switch to UI Inputs
 [Info   : Unity Log] leaving photon
 [Info   : Unity Log] Steam: Leaving lobby... and ruining it for others.
 [Info   : Unity Log] Cancelling Steam Auth Ticket...
-[Warning: Unity Log] RaiseEvent(201) failed. Your event is not being sent! Check if your are in a Room
 [Info   : Unity Log] Disconnected from server for reason DisconnectByClientLogic
 [Info   : Unity Log] Leave to Main Menu
 [Info   : Unity Log] [InputManager] Switch to Player Inputs
 [Info   : Unity Log] [InputManager] Switch to UI Inputs
-[Info   : Unity Log] [2026-12-27T13:47:27] [Info] [PunVoiceClient] [PunVoiceClient(Clone)] PunVoiceClient singleton instance is being reset because destroyed.
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
-[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic To
+[Info   : Unity Log] SCC - Pending | Passed: CP01, CP02 | NotRun: CP03, CP04, CP05, CP06, CP07, CP08
+[Info   : Unity Log] SCC - Passed
+[Info   : Unity Log] [2026-12-27T18:31:06] [Info] [PunVoiceClient] [PunVoiceClient(Clone)] PunVoiceClient singleton instance is being reset because destroyed.

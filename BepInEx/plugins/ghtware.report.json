@@ -1,20 +1,20 @@
 {
   "input": "H:\\Steam\\steamapps\\common\\REPO\\BepInEx\\plugins\\RepoWare.dll",
   "output": "H:\\Steam\\steamapps\\common\\REPO\\BepInEx\\plugins\\ghtware.dll",
-  "createdUtc": "2026-12-27T16:53:37.3033655+00:00",
+  "createdUtc": "2026-12-27T18:31:52.3278793+00:00",
   "renameEnabled": true,
   "fieldsEnabled": true,
   "stringEncryptionEnabled": true,
   "authProtectionEnabled": true,
   "authReturnsProtected": 18,
-  "outputSizeBytes": 1003008,
+  "outputSizeBytes": 1005056,
   "renamedTypes": [
     {
-      "original": "RepoInsighware.EspLabelDesignSettings",
+      "original": "RepoInsighware.EspMask",
       "renamedTo": "x0"
     },
     {
-      "original": "RepoInsighware.EspMask",
+      "original": "RepoInsighware.EspLabelDesignSettings",
       "renamedTo": "x1"
     },
     {
