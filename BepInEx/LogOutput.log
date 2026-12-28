@@ -155,7 +155,8 @@
 [Info   : Unity Log] Commands Loaded (Chat): 8
 [Info   : Unity Log] Commands Loaded (Debug): 26
 [Info   : Unity Log] [MetaSave] MetaSave.es3 found
-[Info   : Unity Log] [Input Manager] Input layout switched from [] to [00000419].
+[Info   : Unity Log] [Input Manager] Input layout switched from [] to [00000409].
+[Info   : Unity Log] Unity - Player ID: 0sCS7UcUqWJacleMtvSD4FBUvtM2
 [Info   : Unity Log] [CosmeticCompat] assets=557 typeAssets=33
   asset type: CosmeticAsset
   image members: 1 icon | nested: 2
@@ -199,88 +200,14 @@
       93f4c1f5-e645-4c08-a819-73c19a5daead
       ShaderVariantAnalytics
   PNG loader: ok
-[Warning: Unity Log] [Perf] cosmetic catalog build (557 entries): 637,8 ms
-[Info   : Unity Log] Unity - Player ID: 0sCS7UcUqWJacleMtvSD4FBUvtM2
+[Warning: Unity Log] [Perf] cosmetic catalog build (557 entries): 830,5 ms
+[Info   : Unity Log] [RemoteConfig] New settings loaded this session; update values accordingly.
 [Info   : Unity Log] [NameSpoof] Fake ping serialization hooks installed.
 [Info   : Unity Log] [NameSpoof] Fake ping local display hook installed.
 [Info   : Unity Log] [NameSpoof] AddToStatsManager hook installed.
 [Info   : Unity Log] [NameSpoof] AddToStatsManagerRPC hook installed.
-[Info   : Unity Log] SCC - Passed
-[Info   : Unity Log] [RemoteConfig] New settings loaded this session; update values accordingly.
 [Info   : Unity Log] leaving photon
 [Info   : Unity Log] Steam: Leaving lobby...
 [Info   : Unity Log] Leave to Main Menu
-[Info   : Unity Log] [InputManager] Switch to UI Inputs
-[Info   : Unity Log] Photon - Set Version: v0.5.4.net3
-[Info   : Unity Log] Photon - Set AppId
-[Info   : Unity Log] Photon - AppId (Realtime): 99515094-45b7-4c98-ab70-a448c548c83d
-[Info   : Unity Log] Photon - AppId (Voice): dfc40a01-c3a4-4395-9707-b71118816d2b
-[Info   : Unity Log] Getting Steam Auth Ticket...
-[Info   : Unity Log] Disconnected from server for reason DisconnectByClientLogic
-[Info   : Unity Log] Cancelling Steam Auth Ticket...
-[Info   : Unity Log] Getting Steam Auth Ticket...
-[Info   : Unity Log] Photon - Set Region: 
-[Info   : Unity Log] Photon - Set Version: v0.5.4.net3
-[Info   : Unity Log] Photon - Set AppId
-[Info   : Unity Log] Photon - AppId (Realtime): 99515094-45b7-4c98-ab70-a448c548c83d
-[Info   : Unity Log] Photon - AppId (Voice): dfc40a01-c3a4-4395-9707-b71118816d2b
-[Info   : Unity Log] Photon - Set Region: 
-[Info   : Unity Log] Photon - Set Version: v0.5.4.net3
-[Info   : Unity Log] Photon - Set AppId
-[Info   : Unity Log] Photon - AppId (Realtime): 99515094-45b7-4c98-ab70-a448c548c83d
-[Info   : Unity Log] Photon - AppId (Voice): dfc40a01-c3a4-4395-9707-b71118816d2b
-[Info   : Unity Log] PunVoiceClientLogic Awake
-[Info   : Unity Log] [InputManager] Switch to Player Inputs
-[Info   : Unity Log] Disconnected from server for reason DisconnectByClientLogic
-[Info   : Unity Log] Connect random.
-[Info   : Unity Log] Cancelling Steam Auth Ticket...
-[Info   : Unity Log] Getting Steam Auth Ticket...
-[Info   : Unity Log] Connected to Master Server
-[Info   : Unity Log] I am creating a custom open lobby named: -00
-[Info   : Unity Log] Created room successfully 9ec19c93-4ce3-49a8-b5a3-5fa1c696fb17 eu
-[Info   : Unity Log] Joined room: 9ec19c93-4ce3-49a8-b5a3-5fa1c696fb17 eu
-[Info   : Unity Log] Created Open Room.
-[Info   : Unity Log] Game Mode: Multiplayer
-[Info   : Unity Log] NetworkConnect destroyed.
-[Info   : Unity Log] Steam: Hosting lobby...
-[Info   : Unity Log] [2026-12-27T18:23:20] [Info] [LOGGER] [VoiceLogger] Disabling VoiceLogger duplicates at the scene root.
-[Warning: Unity Log] [2026-12-27T18:23:20] [Warning] [Recorder] [Voice(Clone)] Refreshing recording for Mic (MCHOSE V9 PRO)
-[Info   : Unity Log] Steam: Lobby created with ID: 109775244724616827
-[Info   : Unity Log] Steam: Lobby entered with ID: 109775244724616827
-[Info   : Unity Log] Steam: Region: 
-[Info   : Unity Log] Created open lobby with ID: 109775244724616827
-[Info   : Unity Log] Steam: Setting lobby data...
-[Info   : Unity Log] Steam: Unlocking lobby...
-[Info   : Unity Log] [InputManager] Switch to UI Inputs
-[Info   : Unity Log] Steam: Lobby member joined: ТГК.exe (76561198841270779)
-[Info   : Unity Log] Player entered room: ТГК.exe (76561198841270779)
-[Info   : Unity Log] Steam: Lobby member joined: ТГК.exe (76561198841270779)
-[Info   : Unity Log] Steam: Lobby member left: ТГК.exe (76561198841270779)
-[Info   : Unity Log] Steam: Locking lobby...
-[Info   : Unity Log] [InputManager] Switch to Player Inputs
-[Info   : Unity Log] [LevelGen] TileGeneration prefix/postfix installed.
-[Info   : Unity Log] [LevelGen] ValuableDirector.SetupHost patched.
-[Info   : Unity Log] [LevelGen] ValuableDirector.SpawnValuable patched.
-[Warning: Unity Log] [Perf] draw tab 7: 425,5 ms
-[Warning: Unity Log] Event.Use() should not be called for events of type Layout
-[Warning: Unity Log] Event.Use() should not be called for events of type Layout
-[Warning: Unity Log] [IW] Liquid Glass blur is unavailable on the active render path. The menu remains usable; no simulated blur is being substituted.
-[Info   : Unity Log] SCC - Pending | Passed: CP01, CP02 | NotRun: CP03, CP04, CP05, CP06, CP07, CP08
 [Info   : Unity Log] SCC - Passed
-[Info   : Unity Log] Player left room: ТГК.exe (76561198841270779)
-[Warning: Unity Log] [2026-12-27T18:27:31] [Warning] [PunVoiceClient] [PunVoiceClient(Clone)] [PV] Remote voice #11 of player 2 not found when trying to remove
 [Info   : Unity Log] [InputManager] Switch to UI Inputs
-[Info   : Unity Log] [InputManager] Switch to Player Inputs
-[Info   : Unity Log] [InputManager] Switch to UI Inputs
-[Info   : Unity Log] [InputManager] Switch to Player Inputs
-[Info   : Unity Log] [InputManager] Switch to UI Inputs
-[Info   : Unity Log] leaving photon
-[Info   : Unity Log] Steam: Leaving lobby... and ruining it for others.
-[Info   : Unity Log] Cancelling Steam Auth Ticket...
-[Info   : Unity Log] Disconnected from server for reason DisconnectByClientLogic
-[Info   : Unity Log] Leave to Main Menu
-[Info   : Unity Log] [InputManager] Switch to Player Inputs
-[Info   : Unity Log] [InputManager] Switch to UI Inputs
-[Info   : Unity Log] SCC - Pending | Passed: CP01, CP02 | NotRun: CP03, CP04, CP05, CP06, CP07, CP08
-[Info   : Unity Log] SCC - Passed
-[Info   : Unity Log] [2026-12-27T18:31:06] [Info] [PunVoiceClient] [PunVoiceClient(Clone)] PunVoiceClient singleton instance is being reset because destroyed.

@@ -1,13 +1,13 @@
 {
   "input": "H:\\Steam\\steamapps\\common\\REPO\\BepInEx\\plugins\\RepoWare.dll",
   "output": "H:\\Steam\\steamapps\\common\\REPO\\BepInEx\\plugins\\ghtware.dll",
-  "createdUtc": "2026-12-27T18:31:52.3278793+00:00",
+  "createdUtc": "2026-12-28T11:45:27.443592+00:00",
   "renameEnabled": true,
   "fieldsEnabled": true,
   "stringEncryptionEnabled": true,
   "authProtectionEnabled": true,
-  "authReturnsProtected": 18,
-  "outputSizeBytes": 1005056,
+  "authReturnsProtected": 21,
+  "outputSizeBytes": 1013248,
   "renamedTypes": [
     {
       "original": "RepoInsighware.EspMask",
@@ -580,1101 +580,1109 @@
       "renamedTo": "m3x"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::Accept(System.String,Insightware.AutentifGIT/Outcome)",
+      "original": "System.Void Insightware.AutentifGIT::EngageCicadaNicknameBlock(System.String,System.Boolean)",
       "renamedTo": "m3y"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::InsideGrace()",
+      "original": "System.Void Insightware.AutentifGIT::Accept(System.String,System.String,System.String,Insightware.AutentifGIT/Outcome)",
       "renamedTo": "m3z"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::TryProvisionalGrant(System.String)",
+      "original": "System.Boolean Insightware.AutentifGIT::InsideGrace()",
       "renamedTo": "m40"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::TryOfflineGrace(System.String,System.String)",
+      "original": "System.Boolean Insightware.AutentifGIT::TryProvisionalGrant(System.String,System.String,System.String)",
       "renamedTo": "m41"
     },
     {
-      "original": "System.String Insightware.AutentifGIT::HandoffPath()",
+      "original": "System.Boolean Insightware.AutentifGIT::TryOfflineGrace(System.String,System.String,System.String,System.String)",
       "renamedTo": "m42"
     },
     {
-      "original": "System.String Insightware.AutentifGIT::ReadHandoffKey()",
+      "original": "System.String Insightware.AutentifGIT::HandoffPath()",
       "renamedTo": "m43"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::DeleteHandoff()",
+      "original": "System.Void Insightware.AutentifGIT::ReadHandoff(System.String\u0026,System.String\u0026,System.String\u0026)",
       "renamedTo": "m44"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::ShowWindow(System.String,System.Boolean)",
+      "original": "System.Void Insightware.AutentifGIT::DeleteHandoff()",
       "renamedTo": "m45"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::SetStatus(System.String,System.Boolean)",
+      "original": "System.Void Insightware.AutentifGIT::ShowWindow(System.String,System.Boolean)",
       "renamedTo": "m46"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::ClearStored()",
+      "original": "System.Void Insightware.AutentifGIT::SetStatus(System.String,System.Boolean)",
       "renamedTo": "m47"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::Fail(Insightware.AutentifGIT/Outcome,Insightware.AutentifGIT/Verdict,System.String)",
+      "original": "System.Void Insightware.AutentifGIT::ClearStored()",
       "renamedTo": "m48"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::VerifyWorker(System.String,System.Int64,Insightware.AutentifGIT/Outcome)",
+      "original": "System.String Insightware.AutentifGIT::FormatRemainingTime(System.Int64)",
       "renamedTo": "m49"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::SameHwid(System.String)",
+      "original": "System.Void Insightware.AutentifGIT::Fail(Insightware.AutentifGIT/Outcome,Insightware.AutentifGIT/Verdict,System.String)",
       "renamedTo": "m4a"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::PublicKeyConfigured()",
+      "original": "System.Void Insightware.AutentifGIT::VerifyWorker(System.String,System.String,System.String,System.Int64,Insightware.AutentifGIT/Outcome)",
       "renamedTo": "m4b"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::TryReadRegistry(System.String,System.Int64\u0026,System.Collections.Generic.Dictionary\u00602\u003CSystem.String,Insightware.AutentifGIT/Record\u003E\u0026,System.String\u0026)",
+      "original": "System.Boolean Insightware.AutentifGIT::SameHwid(System.String)",
       "renamedTo": "m4c"
     },
     {
-      "original": "Insightware.AutentifGIT/Binding Insightware.AutentifGIT::ParseBinding(System.String)",
+      "original": "System.Boolean Insightware.AutentifGIT::PublicKeyConfigured()",
       "renamedTo": "m4d"
     },
     {
-      "original": "Insightware.AutentifGIT/Http Insightware.AutentifGIT::FetchRegistry(System.Boolean,System.String)",
+      "original": "System.Boolean Insightware.AutentifGIT::TryReadRegistry(System.String,System.Int64\u0026,System.Collections.Generic.Dictionary\u00602\u003CSystem.String,Insightware.AutentifGIT/Record\u003E\u0026,System.String\u0026)",
       "renamedTo": "m4e"
     },
     {
-      "original": "Insightware.AutentifGIT/Http Insightware.AutentifGIT::FetchBinding(System.String,System.Boolean,System.String)",
+      "original": "Insightware.AutentifGIT/Binding Insightware.AutentifGIT::ParseBinding(System.String)",
       "renamedTo": "m4f"
     },
     {
-      "original": "Insightware.AutentifGIT/Http Insightware.AutentifGIT::CreateBinding(System.String,System.String,System.String,System.Int64)",
+      "original": "Insightware.AutentifGIT/Http Insightware.AutentifGIT::FetchRegistry(System.Boolean,System.String)",
       "renamedTo": "m4g"
     },
     {
-      "original": "Insightware.AutentifGIT/Http Insightware.AutentifGIT::FetchBans(System.Boolean,System.String)",
+      "original": "Insightware.AutentifGIT/Http Insightware.AutentifGIT::FetchBinding(System.String,System.Boolean,System.String)",
       "renamedTo": "m4h"
     },
     {
-      "original": "System.String Insightware.AutentifGIT::ExplainGitHub(Insightware.AutentifGIT/Http)",
+      "original": "Insightware.AutentifGIT/Http Insightware.AutentifGIT::CreateBinding(System.String,System.String,System.String,System.Int64,System.String,System.String)",
       "renamedTo": "m4i"
     },
     {
-      "original": "Insightware.AutentifGIT/Http Insightware.AutentifGIT::Send(System.String,System.String,System.String,System.String,System.String)",
+      "original": "Insightware.AutentifGIT/Http Insightware.AutentifGIT::FetchBans(System.Boolean,System.String)",
       "renamedTo": "m4j"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::ReadResponse(System.Net.HttpWebResponse,Insightware.AutentifGIT/Http)",
+      "original": "System.String Insightware.AutentifGIT::ExplainGitHub(Insightware.AutentifGIT/Http)",
       "renamedTo": "m4k"
     },
     {
-      "original": "System.String Insightware.AutentifGIT::NormalizeKey(System.String)",
+      "original": "Insightware.AutentifGIT/Http Insightware.AutentifGIT::Send(System.String,System.String,System.String,System.String,System.String)",
       "renamedTo": "m4l"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::IsValidFormat(System.String)",
+      "original": "System.Void Insightware.AutentifGIT::ReadResponse(System.Net.HttpWebResponse,Insightware.AutentifGIT/Http)",
       "renamedTo": "m4m"
     },
     {
-      "original": "System.String Insightware.AutentifGIT::Sha256Hex(System.String)",
+      "original": "System.String Insightware.AutentifGIT::NormalizeKey(System.String)",
       "renamedTo": "m4n"
     },
     {
-      "original": "System.String Insightware.AutentifGIT::Short(System.String)",
+      "original": "System.Boolean Insightware.AutentifGIT::IsValidFormat(System.String)",
       "renamedTo": "m4o"
     },
     {
-      "original": "System.String Insightware.AutentifGIT::ReadHardwareFingerprint()",
+      "original": "System.String Insightware.AutentifGIT::Sha256Hex(System.String)",
       "renamedTo": "m4p"
     },
     {
-      "original": "System.String Insightware.AutentifGIT::ReadLegacyHardwareId()",
+      "original": "System.String Insightware.AutentifGIT::Short(System.String)",
       "renamedTo": "m4q"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::DeriveStorageKeys()",
+      "original": "System.String Insightware.AutentifGIT::ReadHardwareFingerprint()",
       "renamedTo": "m4r"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::SaveStored(System.String,System.Int64,System.Int64,System.Int64,System.Int64)",
+      "original": "System.String Insightware.AutentifGIT::ReadLegacyHardwareId()",
       "renamedTo": "m4s"
     },
     {
-      "original": "System.String Insightware.AutentifGIT::LoadStored()",
+      "original": "System.Void Insightware.AutentifGIT::DeriveStorageKeys()",
       "renamedTo": "m4t"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::FixedTimeEquals(System.Byte[],System.Byte[])",
+      "original": "System.Boolean Insightware.AutentifGIT::SaveStored(System.String,System.Int64,System.Int64,System.Int64,System.Int64,System.String,System.String)",
       "renamedTo": "m4u"
     },
     {
-      "original": "System.String Insightware.AutentifGIT::GetGitHubCredential()",
+      "original": "System.String Insightware.AutentifGIT::LoadStored()",
       "renamedTo": "m4v"
     },
     {
-      "original": "System.Byte[] Insightware.AutentifGIT::CredentialKey(System.String)",
+      "original": "System.Boolean Insightware.AutentifGIT::FixedTimeEquals(System.Byte[],System.Byte[])",
       "renamedTo": "m4w"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::CenterWindow()",
+      "original": "System.String Insightware.AutentifGIT::GetGitHubCredential()",
       "renamedTo": "m4x"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::UpdateAuthWindowVisuals()",
+      "original": "System.Byte[] Insightware.AutentifGIT::CredentialKey(System.String)",
       "renamedTo": "m4y"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::UpdateAuthGlass()",
+      "original": "System.Void Insightware.AutentifGIT::CenterWindow()",
       "renamedTo": "m4z"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::ReleaseAuthGlass()",
+      "original": "System.Void Insightware.AutentifGIT::UpdateAuthWindowVisuals()",
       "renamedTo": "m50"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::RestoreAuthCursorState()",
+      "original": "System.Void Insightware.AutentifGIT::UpdateAuthGlass()",
       "renamedTo": "m51"
     },
     {
-      "original": "UnityEngine.Color Insightware.AutentifGIT::AuthGlassColor(System.Single)",
+      "original": "System.Void Insightware.AutentifGIT::ReleaseAuthGlass()",
       "renamedTo": "m52"
     },
     {
-      "original": "UnityEngine.Color Insightware.AutentifGIT::AuthBlendEdge(UnityEngine.Color,UnityEngine.Color,System.Single)",
+      "original": "System.Void Insightware.AutentifGIT::RestoreAuthCursorState()",
       "renamedTo": "m53"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.AutentifGIT::AuthCreateSurface(System.Single,UnityEngine.Color,UnityEngine.Color)",
+      "original": "UnityEngine.Color Insightware.AutentifGIT::AuthGlassColor(System.Single)",
       "renamedTo": "m54"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::EnsureAuthVisuals()",
+      "original": "UnityEngine.Color Insightware.AutentifGIT::AuthBlendEdge(UnityEngine.Color,UnityEngine.Color,System.Single)",
       "renamedTo": "m55"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::ReleaseAuthVisuals()",
+      "original": "UnityEngine.Texture2D Insightware.AutentifGIT::AuthCreateSurface(System.Single,UnityEngine.Color,UnityEngine.Color)",
       "renamedTo": "m56"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::AuthDestroyTex(UnityEngine.Texture2D\u0026)",
+      "original": "System.Void Insightware.AutentifGIT::EnsureAuthVisuals()",
       "renamedTo": "m57"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.AutentifGIT::AuthWindowStyle()",
+      "original": "System.Void Insightware.AutentifGIT::ReleaseAuthVisuals()",
       "renamedTo": "m58"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.AutentifGIT::AuthFieldStyle()",
+      "original": "System.Void Insightware.AutentifGIT::AuthDestroyTex(UnityEngine.Texture2D\u0026)",
       "renamedTo": "m59"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.AutentifGIT::AuthLabel(System.Int32,UnityEngine.FontStyle,UnityEngine.TextAnchor,UnityEngine.Color,System.Boolean)",
+      "original": "UnityEngine.GUIStyle Insightware.AutentifGIT::AuthWindowStyle()",
       "renamedTo": "m5a"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::AuthGlassButton(UnityEngine.Rect,System.String,System.Boolean)",
+      "original": "UnityEngine.GUIStyle Insightware.AutentifGIT::AuthFieldStyle()",
       "renamedTo": "m5b"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::EnsureAuthCursor()",
+      "original": "UnityEngine.GUIStyle Insightware.AutentifGIT::AuthLabel(System.Int32,UnityEngine.FontStyle,UnityEngine.TextAnchor,UnityEngine.Color,System.Boolean)",
       "renamedTo": "m5c"
     },
     {
-      "original": "System.Boolean Insightware.AutentifGIT::AuthPointInside(System.Single,System.Single,UnityEngine.Vector2[])",
+      "original": "System.Boolean Insightware.AutentifGIT::AuthGlassButton(UnityEngine.Rect,System.String,System.Boolean)",
       "renamedTo": "m5d"
     },
     {
-      "original": "System.Single Insightware.AutentifGIT::AuthPolygonDistance(System.Single,System.Single,UnityEngine.Vector2[])",
+      "original": "System.Void Insightware.AutentifGIT::EnsureAuthCursor()",
       "renamedTo": "m5e"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::DrawAuthCursor()",
+      "original": "System.Boolean Insightware.AutentifGIT::AuthPointInside(System.Single,System.Single,UnityEngine.Vector2[])",
       "renamedTo": "m5f"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::DrawWindow(System.Int32)",
+      "original": "System.Single Insightware.AutentifGIT::AuthPolygonDistance(System.Single,System.Single,UnityEngine.Vector2[])",
       "renamedTo": "m5g"
     },
     {
-      "original": "System.Void Insightware.AutentifGIT::Submit()",
+      "original": "System.Void Insightware.AutentifGIT::DrawAuthCursor()",
       "renamedTo": "m5h"
     },
     {
-      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::Rgba(System.Single,System.Single,System.Single,System.Single)",
+      "original": "System.Void Insightware.AutentifGIT::DrawWindow(System.Int32)",
       "renamedTo": "m5i"
     },
     {
-      "original": "Insightware.Styles.UIThemeStyleRender/ThemePalette Insightware.Styles.UIThemeStyleRender::BuildPalette(System.Int32)",
+      "original": "System.Void Insightware.AutentifGIT::Submit()",
       "renamedTo": "m5j"
     },
     {
-      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::GetAuroraBaseAccent(System.Int32)",
+      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::Rgba(System.Single,System.Single,System.Single,System.Single)",
       "renamedTo": "m5k"
     },
     {
-      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::GetAuroraAnimatedAccent(System.Boolean)",
+      "original": "Insightware.Styles.UIThemeStyleRender/ThemePalette Insightware.Styles.UIThemeStyleRender::BuildPalette(System.Int32)",
       "renamedTo": "m5l"
     },
     {
-      "original": "System.Void Insightware.Styles.UIThemeStyleRender::EnsureAuroraDiscTexture()",
+      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::GetAuroraBaseAccent(System.Int32)",
       "renamedTo": "m5m"
     },
     {
-      "original": "System.Void Insightware.Styles.UIThemeStyleRender::SetStyleBackgrounds(UnityEngine.GUIStyle,UnityEngine.Texture2D)",
+      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::GetAuroraAnimatedAccent(System.Boolean)",
       "renamedTo": "m5n"
     },
     {
-      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::ScaleRgb(UnityEngine.Color,System.Single)",
+      "original": "System.Void Insightware.Styles.UIThemeStyleRender::EnsureAuroraDiscTexture()",
       "renamedTo": "m5o"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::RoundedRect(System.Int32,System.Int32,UnityEngine.Color,UnityEngine.Color,System.Int32)",
+      "original": "System.Void Insightware.Styles.UIThemeStyleRender::SetStyleBackgrounds(UnityEngine.GUIStyle,UnityEngine.Texture2D)",
       "renamedTo": "m5p"
     },
     {
-      "original": "System.Single Insightware.Styles.UIThemeStyleRender::SignedRoundedDistance(System.Single,System.Single,System.Single,System.Single,System.Single)",
+      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::ScaleRgb(UnityEngine.Color,System.Single)",
       "renamedTo": "m5q"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::GlowRect(System.Int32,System.Int32,UnityEngine.Color)",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::RoundedRect(System.Int32,System.Int32,UnityEngine.Color,UnityEngine.Color,System.Int32)",
       "renamedTo": "m5r"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::FadingLine(System.Int32,UnityEngine.Color)",
+      "original": "System.Single Insightware.Styles.UIThemeStyleRender::SignedRoundedDistance(System.Single,System.Single,System.Single,System.Single,System.Single)",
       "renamedTo": "m5s"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::ScrollbarTexture(UnityEngine.Color,System.Int32,System.Int32,System.Int32)",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::GlowRect(System.Int32,System.Int32,UnityEngine.Color)",
       "renamedTo": "m5t"
     },
     {
-      "original": "System.Void Insightware.Styles.UIThemeStyleRender::SetScrollbarBackgrounds(UnityEngine.GUIStyle,UnityEngine.Texture2D,UnityEngine.Texture2D)",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::FadingLine(System.Int32,UnityEngine.Color)",
       "renamedTo": "m5u"
     },
     {
-      "original": "System.Single Insightware.Styles.UIThemeStyleRender::Breathe(System.Single,System.Single,System.Single)",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::ScrollbarTexture(UnityEngine.Color,System.Int32,System.Int32,System.Int32)",
       "renamedTo": "m5v"
     },
     {
-      "original": "System.Single Insightware.Styles.UIThemeStyleRender::BeginEntrance()",
+      "original": "System.Void Insightware.Styles.UIThemeStyleRender::SetScrollbarBackgrounds(UnityEngine.GUIStyle,UnityEngine.Texture2D,UnityEngine.Texture2D)",
       "renamedTo": "m5w"
     },
     {
-      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::GetStableControlHint(System.String,System.Int32)",
+      "original": "System.Single Insightware.Styles.UIThemeStyleRender::Breathe(System.Single,System.Single,System.Single)",
       "renamedTo": "m5x"
     },
     {
-      "original": "Insightware.Styles.UIThemeStyleRender/Anim Insightware.Styles.UIThemeStyleRender::GetAnim(System.Int32)",
+      "original": "System.Single Insightware.Styles.UIThemeStyleRender::BeginEntrance()",
       "renamedTo": "m5y"
     },
     {
-      "original": "Insightware.Styles.UIThemeStyleRender/SidebarAnim Insightware.Styles.UIThemeStyleRender::GetSidebarAnim(System.Int32)",
+      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::GetStableControlHint(System.String,System.Int32)",
       "renamedTo": "m5z"
     },
     {
-      "original": "Insightware.Styles.UIThemeStyleRender/CheckboxAnim Insightware.Styles.UIThemeStyleRender::GetCheckboxAnim(System.Int32)",
+      "original": "Insightware.Styles.UIThemeStyleRender/Anim Insightware.Styles.UIThemeStyleRender::GetAnim(System.Int32)",
       "renamedTo": "m60"
     },
     {
-      "original": "System.Void Insightware.Styles.UIThemeStyleRender::ApplySkinScrollbars(UnityEngine.GUISkin,UnityEngine.GUIStyle,UnityEngine.GUIStyle,UnityEngine.GUIStyle,UnityEngine.GUIStyle)",
+      "original": "Insightware.Styles.UIThemeStyleRender/SidebarAnim Insightware.Styles.UIThemeStyleRender::GetSidebarAnim(System.Int32)",
       "renamedTo": "m61"
     },
     {
-      "original": "System.Boolean Insightware.Styles.UIThemeStyleRender::DrawButtonCore(UnityEngine.Rect,System.String,UnityEngine.Color,System.Single)",
+      "original": "Insightware.Styles.UIThemeStyleRender/CheckboxAnim Insightware.Styles.UIThemeStyleRender::GetCheckboxAnim(System.Int32)",
       "renamedTo": "m62"
     },
     {
-      "original": "System.Boolean Insightware.Styles.UIThemeStyleRender::DrawCheckboxCore(UnityEngine.Rect,System.String,System.Boolean,System.Single)",
+      "original": "System.Void Insightware.Styles.UIThemeStyleRender::ApplySkinScrollbars(UnityEngine.GUISkin,UnityEngine.GUIStyle,UnityEngine.GUIStyle,UnityEngine.GUIStyle,UnityEngine.GUIStyle)",
       "renamedTo": "m63"
     },
     {
-      "original": "System.Void Insightware.Styles.UIThemeStyleRender::EnsureSidebarTextStyles()",
+      "original": "System.Boolean Insightware.Styles.UIThemeStyleRender::DrawButtonCore(UnityEngine.Rect,System.String,UnityEngine.Color,System.Single)",
       "renamedTo": "m64"
     },
     {
-      "original": "System.Void Insightware.Styles.UIThemeStyleRender::EnsureCachedTextStyles()",
+      "original": "System.Boolean Insightware.Styles.UIThemeStyleRender::DrawCheckboxCore(UnityEngine.Rect,System.String,System.Boolean,System.Single)",
       "renamedTo": "m65"
     },
     {
-      "original": "System.String Insightware.Styles.UIThemeStyleRender::GetTrackedText(System.String)",
+      "original": "System.Void Insightware.Styles.UIThemeStyleRender::EnsureSidebarTextStyles()",
       "renamedTo": "m66"
     },
     {
-      "original": "System.String Insightware.Styles.UIThemeStyleRender::Tracked(System.String,System.Int32)",
+      "original": "System.Void Insightware.Styles.UIThemeStyleRender::EnsureCachedTextStyles()",
       "renamedTo": "m67"
     },
     {
-      "original": "System.Void Insightware.Styles.WatermarkStyle::Ensure()",
+      "original": "System.String Insightware.Styles.UIThemeStyleRender::GetTrackedText(System.String)",
       "renamedTo": "m68"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.SidebarStyle::CreateSidebarLabelStyle(System.Int32,UnityEngine.FontStyle,UnityEngine.TextAnchor)",
+      "original": "System.String Insightware.Styles.UIThemeStyleRender::Tracked(System.String,System.Int32)",
       "renamedTo": "m69"
     },
     {
-      "original": "System.Void Insightware.Styles.SidebarStyle::EnsureStyles()",
+      "original": "System.Void Insightware.Styles.WatermarkStyle::Ensure()",
       "renamedTo": "m6a"
     },
     {
-      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Coverage(System.Single)",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.SidebarStyle::CreateSidebarLabelStyle(System.Int32,UnityEngine.FontStyle,UnityEngine.TextAnchor)",
       "renamedTo": "m6b"
     },
     {
-      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Circle(UnityEngine.Vector2,System.Single,System.Single,System.Single)",
+      "original": "System.Void Insightware.Styles.SidebarStyle::EnsureStyles()",
       "renamedTo": "m6c"
     },
     {
-      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Segment(UnityEngine.Vector2,System.Single,System.Single,System.Single,System.Single)",
+      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Coverage(System.Single)",
       "renamedTo": "m6d"
     },
     {
-      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Line(UnityEngine.Vector2,System.Single,System.Single,System.Single,System.Single,System.Single)",
+      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Circle(UnityEngine.Vector2,System.Single,System.Single,System.Single)",
       "renamedTo": "m6e"
     },
     {
-      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Ellipse(UnityEngine.Vector2,System.Single,System.Single,System.Single,System.Single)",
+      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Segment(UnityEngine.Vector2,System.Single,System.Single,System.Single,System.Single)",
       "renamedTo": "m6f"
     },
     {
-      "original": "UnityEngine.Vector2 Insightware.Styles.InsightwareIconFactory::Rotate(UnityEngine.Vector2,UnityEngine.Vector2,System.Single)",
+      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Line(UnityEngine.Vector2,System.Single,System.Single,System.Single,System.Single,System.Single)",
       "renamedTo": "m6g"
     },
     {
-      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Sub(System.Single,System.Single)",
+      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Ellipse(UnityEngine.Vector2,System.Single,System.Single,System.Single,System.Single)",
       "renamedTo": "m6h"
     },
     {
-      "original": "System.Void Insightware.Styles.InsightwareIconFactory::Evaluate(System.Int32,UnityEngine.Vector2,System.Single\u0026,System.Single\u0026)",
+      "original": "UnityEngine.Vector2 Insightware.Styles.InsightwareIconFactory::Rotate(UnityEngine.Vector2,UnityEngine.Vector2,System.Single)",
       "renamedTo": "m6i"
     },
     {
-      "original": "System.Void Insightware.Styles.ESPStyleRender::EnsureResources()",
+      "original": "System.Single Insightware.Styles.InsightwareIconFactory::Sub(System.Single,System.Single)",
       "renamedTo": "m6j"
     },
     {
-      "original": "System.Void Insightware.Styles.ESPStyleRender::RefreshStyleIfNeeded(System.Boolean)",
+      "original": "System.Void Insightware.Styles.InsightwareIconFactory::Evaluate(System.Int32,UnityEngine.Vector2,System.Single\u0026,System.Single\u0026)",
       "renamedTo": "m6k"
+    },
+    {
+      "original": "System.Void Insightware.Styles.ESPStyleRender::EnsureResources()",
+      "renamedTo": "m6l"
+    },
+    {
+      "original": "System.Void Insightware.Styles.ESPStyleRender::RefreshStyleIfNeeded(System.Boolean)",
+      "renamedTo": "m6m"
     }
   ],
   "renamedFields": [
     {
       "original": "UnityEngine.Rect[] RepoInsighware.EspMask::holes",
-      "renamedTo": "f6l"
-    },
-    {
-      "original": "System.Int32 RepoInsighware.EspMask::holeCount",
-      "renamedTo": "f6m"
-    },
-    {
-      "original": "UnityEngine.Rect[] RepoInsighware.EspMask::parts",
       "renamedTo": "f6n"
     },
     {
-      "original": "UnityEngine.Rect[] RepoInsighware.EspMask::spare",
+      "original": "System.Int32 RepoInsighware.EspMask::holeCount",
       "renamedTo": "f6o"
     },
     {
-      "original": "System.Int32 RepoInsighware.EspMask::partCount",
+      "original": "UnityEngine.Rect[] RepoInsighware.EspMask::parts",
       "renamedTo": "f6p"
     },
     {
-      "original": "System.Boolean RepoInsighware.EspMask::clipped",
+      "original": "UnityEngine.Rect[] RepoInsighware.EspMask::spare",
       "renamedTo": "f6q"
     },
     {
-      "original": "UnityEngine.Vector2[] RepoInsighware.EspMask::inPos",
+      "original": "System.Int32 RepoInsighware.EspMask::partCount",
       "renamedTo": "f6r"
     },
     {
-      "original": "UnityEngine.Color[] RepoInsighware.EspMask::inCol",
+      "original": "System.Boolean RepoInsighware.EspMask::clipped",
       "renamedTo": "f6s"
     },
     {
-      "original": "UnityEngine.Vector2[][] RepoInsighware.EspMask::workPosA",
+      "original": "UnityEngine.Vector2[] RepoInsighware.EspMask::inPos",
       "renamedTo": "f6t"
     },
     {
-      "original": "UnityEngine.Vector2[][] RepoInsighware.EspMask::workPosB",
+      "original": "UnityEngine.Color[] RepoInsighware.EspMask::inCol",
       "renamedTo": "f6u"
     },
     {
-      "original": "UnityEngine.Color[][] RepoInsighware.EspMask::workColA",
+      "original": "UnityEngine.Vector2[][] RepoInsighware.EspMask::workPosA",
       "renamedTo": "f6v"
     },
     {
-      "original": "UnityEngine.Color[][] RepoInsighware.EspMask::workColB",
+      "original": "UnityEngine.Vector2[][] RepoInsighware.EspMask::workPosB",
       "renamedTo": "f6w"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Watermarkss::wmBackground",
+      "original": "UnityEngine.Color[][] RepoInsighware.EspMask::workColA",
       "renamedTo": "f6x"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Watermarkss::wmBadge",
+      "original": "UnityEngine.Color[][] RepoInsighware.EspMask::workColB",
       "renamedTo": "f6y"
     },
     {
-      "original": "UnityEngine.GUIStyle RepoInsighware.Watermarkss::wmBadgeStyle",
+      "original": "UnityEngine.Texture2D RepoInsighware.Watermarkss::wmBackground",
       "renamedTo": "f6z"
     },
     {
-      "original": "UnityEngine.GUIStyle RepoInsighware.Watermarkss::wmBrandStyle",
+      "original": "UnityEngine.Texture2D RepoInsighware.Watermarkss::wmBadge",
       "renamedTo": "f70"
     },
     {
-      "original": "System.String RepoInsighware.Watermarkss::wmBrandRich",
+      "original": "UnityEngine.GUIStyle RepoInsighware.Watermarkss::wmBadgeStyle",
       "renamedTo": "f71"
     },
     {
-      "original": "System.Single RepoInsighware.Watermarkss::wmBrandRichAlpha",
+      "original": "UnityEngine.GUIStyle RepoInsighware.Watermarkss::wmBrandStyle",
       "renamedTo": "f72"
     },
     {
-      "original": "System.Single RepoInsighware.Watermarkss::wmWidth",
+      "original": "System.String RepoInsighware.Watermarkss::wmBrandRich",
       "renamedTo": "f73"
     },
     {
-      "original": "System.Int32 RepoInsighware.Watermarkss::wmThemeVersion",
+      "original": "System.Single RepoInsighware.Watermarkss::wmBrandRichAlpha",
       "renamedTo": "f74"
     },
     {
-      "original": "System.Int32 RepoInsighware.Watermarkss::wmRichSecond",
+      "original": "System.Single RepoInsighware.Watermarkss::wmWidth",
       "renamedTo": "f75"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.String\u003E RepoInsighware.Loc::Ru",
+      "original": "System.Int32 RepoInsighware.Watermarkss::wmThemeVersion",
       "renamedTo": "f76"
     },
     {
-      "original": "UnityEngine.Color RepoInsighware.EspWorldIcons::OutlineColor",
+      "original": "System.Int32 RepoInsighware.Watermarkss::wmRichSecond",
       "renamedTo": "f77"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::truck",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.String\u003E RepoInsighware.Loc::Ru",
       "renamedTo": "f78"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::collector",
+      "original": "UnityEngine.Color RepoInsighware.EspWorldIcons::OutlineColor",
       "renamedTo": "f79"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::collectorDone",
+      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::truck",
       "renamedTo": "f7a"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::collectorActive",
+      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::collector",
       "renamedTo": "f7b"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::keycard",
+      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::collectorDone",
       "renamedTo": "f7c"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::skull",
+      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::collectorActive",
       "renamedTo": "f7d"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::pill",
+      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::keycard",
       "renamedTo": "f7e"
     },
     {
-      "original": "UnityEngine.GUIStyle RepoInsighware.EspWorldIcons::badgeStyle",
+      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::skull",
       "renamedTo": "f7f"
     },
     {
-      "original": "System.String[] RepoInsighware.EspWorldIcons::badgeTexts",
+      "original": "UnityEngine.Texture2D RepoInsighware.EspWorldIcons::pill",
       "renamedTo": "f7g"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CItemGun,RepoInsighware.IW_GunTweaks/GunDefaults\u003E RepoInsighware.IW_GunTweaks::defaults",
+      "original": "UnityEngine.GUIStyle RepoInsighware.EspWorldIcons::badgeStyle",
       "renamedTo": "f7h"
     },
     {
-      "original": "System.Collections.Generic.List\u00601\u003CItemGun\u003E RepoInsighware.IW_GunTweaks::deadKeys",
+      "original": "System.String[] RepoInsighware.EspWorldIcons::badgeTexts",
       "renamedTo": "f7i"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CRepoInsighware.Design.Anim/TweenKey,RepoInsighware.Design.Anim/Tween\u003E RepoInsighware.Design.Anim::Tweens",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CItemGun,RepoInsighware.IW_GunTweaks/GunDefaults\u003E RepoInsighware.IW_GunTweaks::defaults",
       "renamedTo": "f7j"
     },
     {
-      "original": "System.Collections.Generic.List\u00601\u003CRepoInsighware.Design.Anim/Tween\u003E RepoInsighware.Design.Anim::ActiveTweens",
+      "original": "System.Collections.Generic.List\u00601\u003CItemGun\u003E RepoInsighware.IW_GunTweaks::deadKeys",
       "renamedTo": "f7k"
     },
     {
-      "original": "System.Single RepoInsighware.Design.Anim::menuProgress",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CRepoInsighware.Design.Anim/TweenKey,RepoInsighware.Design.Anim/Tween\u003E RepoInsighware.Design.Anim::Tweens",
       "renamedTo": "f7l"
     },
     {
-      "original": "System.Single RepoInsighware.Design.Anim::menuVelocity",
+      "original": "System.Collections.Generic.List\u00601\u003CRepoInsighware.Design.Anim/Tween\u003E RepoInsighware.Design.Anim::ActiveTweens",
       "renamedTo": "f7m"
     },
     {
-      "original": "System.Single RepoInsighware.Design.Anim::menuTarget",
+      "original": "System.Single RepoInsighware.Design.Anim::menuProgress",
       "renamedTo": "f7n"
     },
     {
-      "original": "System.Single RepoInsighware.Design.Anim::menuOpenStart",
+      "original": "System.Single RepoInsighware.Design.Anim::menuVelocity",
       "renamedTo": "f7o"
     },
     {
-      "original": "System.Single RepoInsighware.Design.Anim::tabProgress",
+      "original": "System.Single RepoInsighware.Design.Anim::menuTarget",
       "renamedTo": "f7p"
     },
     {
-      "original": "System.Single RepoInsighware.Design.Anim::tabVelocity",
+      "original": "System.Single RepoInsighware.Design.Anim::menuOpenStart",
       "renamedTo": "f7q"
     },
     {
-      "original": "System.Single RepoInsighware.Design.Anim::tabDirection",
+      "original": "System.Single RepoInsighware.Design.Anim::tabProgress",
       "renamedTo": "f7r"
     },
     {
-      "original": "System.Single RepoInsighware.Design.Anim::localTransitionStart",
+      "original": "System.Single RepoInsighware.Design.Anim::tabVelocity",
       "renamedTo": "f7s"
     },
     {
-      "original": "System.Int32 RepoInsighware.Design.Anim::lastTickFrame",
+      "original": "System.Single RepoInsighware.Design.Anim::tabDirection",
       "renamedTo": "f7t"
     },
     {
-      "original": "UnityEngine.Rect RepoInsighware.Design.Anim::SingletonRect",
+      "original": "System.Single RepoInsighware.Design.Anim::localTransitionStart",
       "renamedTo": "f7u"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Design.CollectorArt::ring",
+      "original": "System.Int32 RepoInsighware.Design.Anim::lastTickFrame",
       "renamedTo": "f7v"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Design.CollectorArt::arc",
+      "original": "UnityEngine.Rect RepoInsighware.Design.Anim::SingletonRect",
       "renamedTo": "f7w"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Design.CollectorArt::bar",
+      "original": "UnityEngine.Texture2D RepoInsighware.Design.CollectorArt::ring",
       "renamedTo": "f7x"
     },
     {
-      "original": "UnityEngine.Color32[] RepoInsighware.Design.CollectorArt::arcPixels",
+      "original": "UnityEngine.Texture2D RepoInsighware.Design.CollectorArt::arc",
       "renamedTo": "f7y"
     },
     {
-      "original": "System.Int32 RepoInsighware.Design.CollectorArt::arcStep",
+      "original": "UnityEngine.Texture2D RepoInsighware.Design.CollectorArt::bar",
       "renamedTo": "f7z"
     },
     {
-      "original": "UnityEngine.Rect[] RepoInsighware.Design.EspPreviewArt::figureBounds",
+      "original": "UnityEngine.Color32[] RepoInsighware.Design.CollectorArt::arcPixels",
       "renamedTo": "f80"
     },
     {
-      "original": "UnityEngine.Texture2D[] RepoInsighware.Design.EspPreviewArt::figures",
+      "original": "System.Int32 RepoInsighware.Design.CollectorArt::arcStep",
       "renamedTo": "f81"
     },
     {
-      "original": "RepoInsighware.Design.EspPreviewArt/Stage RepoInsighware.Design.EspPreviewArt::corridor",
+      "original": "UnityEngine.Rect[] RepoInsighware.Design.EspPreviewArt::figureBounds",
       "renamedTo": "f82"
     },
     {
-      "original": "RepoInsighware.Design.EspPreviewArt/Stage RepoInsighware.Design.EspPreviewArt::solidWall",
+      "original": "UnityEngine.Texture2D[] RepoInsighware.Design.EspPreviewArt::figures",
       "renamedTo": "f83"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Design.EspPreviewArt::track",
+      "original": "RepoInsighware.Design.EspPreviewArt/Stage RepoInsighware.Design.EspPreviewArt::corridor",
       "renamedTo": "f84"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Design.EspPreviewArt::shadow",
+      "original": "RepoInsighware.Design.EspPreviewArt/Stage RepoInsighware.Design.EspPreviewArt::solidWall",
       "renamedTo": "f85"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.EspPreviewArt::vaseY",
+      "original": "UnityEngine.Texture2D RepoInsighware.Design.EspPreviewArt::track",
       "renamedTo": "f86"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.EspPreviewArt::vaseR",
+      "original": "UnityEngine.Texture2D RepoInsighware.Design.EspPreviewArt::shadow",
       "renamedTo": "f87"
     },
     {
-      "original": "UnityEngine.GUIStyle RepoInsighware.Design.ESPStyle::labelStyle",
+      "original": "System.Single[] RepoInsighware.Design.EspPreviewArt::vaseY",
       "renamedTo": "f88"
     },
     {
-      "original": "UnityEngine.GUIStyle RepoInsighware.Design.ESPStyle::panelStyle",
+      "original": "System.Single[] RepoInsighware.Design.EspPreviewArt::vaseR",
       "renamedTo": "f89"
     },
     {
-      "original": "UnityEngine.GUIStyle RepoInsighware.Design.ESPStyle::outlineStyle",
+      "original": "UnityEngine.GUIStyle RepoInsighware.Design.ESPStyle::labelStyle",
       "renamedTo": "f8a"
     },
     {
-      "original": "System.Int32 RepoInsighware.Design.ESPStyle::cachedStyleKey",
+      "original": "UnityEngine.GUIStyle RepoInsighware.Design.ESPStyle::panelStyle",
       "renamedTo": "f8b"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Design.ESPStyle::panelMask",
+      "original": "UnityEngine.GUIStyle RepoInsighware.Design.ESPStyle::outlineStyle",
       "renamedTo": "f8c"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Design.ESPStyle::outlineMask",
+      "original": "System.Int32 RepoInsighware.Design.ESPStyle::cachedStyleKey",
       "renamedTo": "f8d"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Design.ESPStyle::dotMask",
+      "original": "UnityEngine.Texture2D RepoInsighware.Design.ESPStyle::panelMask",
       "renamedTo": "f8e"
     },
     {
-      "original": "UnityEngine.Texture2D RepoInsighware.Design.ESPStyle::designRingMask",
+      "original": "UnityEngine.Texture2D RepoInsighware.Design.ESPStyle::outlineMask",
       "renamedTo": "f8f"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,UnityEngine.GUIStyle\u003E RepoInsighware.Design.ESPStyle::styleCache",
+      "original": "UnityEngine.Texture2D RepoInsighware.Design.ESPStyle::dotMask",
       "renamedTo": "f8g"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.String,RepoInsighware.Design.ESPStyle/LabelLayout\u003E RepoInsighware.Design.ESPStyle::layouts",
+      "original": "UnityEngine.Texture2D RepoInsighware.Design.ESPStyle::designRingMask",
       "renamedTo": "f8h"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.String,RepoInsighware.Design.ESPStyle/ChipLayout\u003E RepoInsighware.Design.ESPStyle::chipLayouts",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,UnityEngine.GUIStyle\u003E RepoInsighware.Design.ESPStyle::styleCache",
       "renamedTo": "f8i"
     },
     {
-      "original": "System.Boolean RepoInsighware.Design.GlassGpu::probed",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.String,RepoInsighware.Design.ESPStyle/LabelLayout\u003E RepoInsighware.Design.ESPStyle::layouts",
       "renamedTo": "f8j"
     },
     {
-      "original": "UnityEngine.Material RepoInsighware.Design.GlassGpu::addMaterial",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.String,RepoInsighware.Design.ESPStyle/ChipLayout\u003E RepoInsighware.Design.ESPStyle::chipLayouts",
       "renamedTo": "f8k"
     },
     {
-      "original": "UnityEngine.Material RepoInsighware.Design.GlassGpu::multiplyMaterial",
+      "original": "System.Boolean RepoInsighware.Design.GlassGpu::probed",
       "renamedTo": "f8l"
     },
     {
-      "original": "System.Boolean RepoInsighware.Design.GlassGpu::rawProbed",
+      "original": "UnityEngine.Material RepoInsighware.Design.GlassGpu::addMaterial",
       "renamedTo": "f8m"
     },
     {
-      "original": "System.Boolean RepoInsighware.Design.GlassGpu::rawSupported",
+      "original": "UnityEngine.Material RepoInsighware.Design.GlassGpu::multiplyMaterial",
       "renamedTo": "f8n"
     },
     {
-      "original": "UnityEngine.Texture2D[] RepoInsighware.Design.NavIcons::cache",
+      "original": "System.Boolean RepoInsighware.Design.GlassGpu::rawProbed",
       "renamedTo": "f8o"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape0",
+      "original": "System.Boolean RepoInsighware.Design.GlassGpu::rawSupported",
       "renamedTo": "f8p"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape1",
+      "original": "UnityEngine.Texture2D[] RepoInsighware.Design.NavIcons::cache",
       "renamedTo": "f8q"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape2",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape0",
       "renamedTo": "f8r"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape3",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape1",
       "renamedTo": "f8s"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape4",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape2",
       "renamedTo": "f8t"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape5",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape3",
       "renamedTo": "f8u"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape6",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape4",
       "renamedTo": "f8v"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape7",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape5",
       "renamedTo": "f8w"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape8",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape6",
       "renamedTo": "f8x"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape9",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape7",
       "renamedTo": "f8y"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape10",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape8",
       "renamedTo": "f8z"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape11",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape9",
       "renamedTo": "f90"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape12",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape10",
       "renamedTo": "f91"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape13",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape11",
       "renamedTo": "f92"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape14",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape12",
       "renamedTo": "f93"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape15",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape13",
       "renamedTo": "f94"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape16",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape14",
       "renamedTo": "f95"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape17",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape15",
       "renamedTo": "f96"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::ShapeCheck",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape16",
       "renamedTo": "f97"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::ShapeCheckSmall",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::Shape17",
       "renamedTo": "f98"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::ShapeTriangle",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::ShapeCheck",
       "renamedTo": "f99"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::ShapeArrowDown",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::ShapeCheckSmall",
       "renamedTo": "f9a"
     },
     {
-      "original": "System.Single[] RepoInsighware.Design.NavIcons::ShapeArrowLeft",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::ShapeTriangle",
       "renamedTo": "f9b"
     },
     {
-      "original": "System.String[] Insightware.Styles.UIThemeStyleRender::schemeNames",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::ShapeArrowDown",
       "renamedTo": "f9c"
     },
     {
-      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::schemeIndex",
+      "original": "System.Single[] RepoInsighware.Design.NavIcons::ShapeArrowLeft",
       "renamedTo": "f9d"
     },
     {
-      "original": "Insightware.Styles.UIThemeStyleRender/ThemePalette Insightware.Styles.UIThemeStyleRender::currentPalette",
+      "original": "System.String[] Insightware.Styles.UIThemeStyleRender::schemeNames",
       "renamedTo": "f9e"
     },
     {
-      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::themeVersion",
+      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::schemeIndex",
       "renamedTo": "f9f"
     },
     {
-      "original": "System.String[] Insightware.Styles.UIThemeStyleRender::auroraAccentNames",
+      "original": "Insightware.Styles.UIThemeStyleRender/ThemePalette Insightware.Styles.UIThemeStyleRender::currentPalette",
       "renamedTo": "f9g"
     },
     {
-      "original": "System.Single[] Insightware.Styles.UIThemeStyleRender::auroraAccentHoverT",
+      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::themeVersion",
       "renamedTo": "f9h"
     },
     {
-      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::auroraAccentChoice",
+      "original": "System.String[] Insightware.Styles.UIThemeStyleRender::auroraAccentNames",
       "renamedTo": "f9i"
     },
     {
-      "original": "System.Single Insightware.Styles.UIThemeStyleRender::auroraRevealTime",
+      "original": "System.Single[] Insightware.Styles.UIThemeStyleRender::auroraAccentHoverT",
       "renamedTo": "f9j"
     },
     {
-      "original": "System.Single Insightware.Styles.UIThemeStyleRender::auroraAnimFrame",
+      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::auroraAccentChoice",
       "renamedTo": "f9k"
     },
     {
-      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::auroraAnimAccent",
+      "original": "System.Single Insightware.Styles.UIThemeStyleRender::auroraRevealTime",
       "renamedTo": "f9l"
     },
     {
-      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::auroraAnimGlow",
+      "original": "System.Single Insightware.Styles.UIThemeStyleRender::auroraAnimFrame",
       "renamedTo": "f9m"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::auroraDiscTexture",
+      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::auroraAnimAccent",
       "renamedTo": "f9n"
     },
     {
-      "original": "UnityEngine.Color[] Insightware.Styles.UIThemeStyleRender::swatchCache",
+      "original": "UnityEngine.Color Insightware.Styles.UIThemeStyleRender::auroraAnimGlow",
       "renamedTo": "f9o"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::panelStyle",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::auroraDiscTexture",
       "renamedTo": "f9p"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::headerStyle",
+      "original": "UnityEngine.Color[] Insightware.Styles.UIThemeStyleRender::swatchCache",
       "renamedTo": "f9q"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::labelStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::panelStyle",
       "renamedTo": "f9r"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::sectionStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::headerStyle",
       "renamedTo": "f9s"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::buttonLabelStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::labelStyle",
       "renamedTo": "f9t"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::headerShadowStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::sectionStyle",
       "renamedTo": "f9u"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::sectionCenteredStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::buttonLabelStyle",
       "renamedTo": "f9v"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::checkboxLabelStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::headerShadowStyle",
       "renamedTo": "f9w"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::sidebarNavRectStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::sectionCenteredStyle",
       "renamedTo": "f9x"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::sidebarNavGUILayoutStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::checkboxLabelStyle",
       "renamedTo": "f9y"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::sidebarChevronStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::sidebarNavRectStyle",
       "renamedTo": "f9z"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CInsightware.Styles.UIThemeStyleRender/NineSliceStyleKey,UnityEngine.GUIStyle\u003E Insightware.Styles.UIThemeStyleRender::nineSliceStyleCache",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::sidebarNavGUILayoutStyle",
       "renamedTo": "fa0"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.String\u003E Insightware.Styles.UIThemeStyleRender::trackedTextCache",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::sidebarChevronStyle",
       "renamedTo": "fa1"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::scrollViewStyle",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CInsightware.Styles.UIThemeStyleRender/NineSliceStyleKey,UnityEngine.GUIStyle\u003E Insightware.Styles.UIThemeStyleRender::nineSliceStyleCache",
       "renamedTo": "fa2"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::verticalScrollbarStyle",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.String\u003E Insightware.Styles.UIThemeStyleRender::trackedTextCache",
       "renamedTo": "fa3"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::verticalScrollbarThumbStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::scrollViewStyle",
       "renamedTo": "fa4"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::horizontalScrollbarStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::verticalScrollbarStyle",
       "renamedTo": "fa5"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::horizontalScrollbarThumbStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::verticalScrollbarThumbStyle",
       "renamedTo": "fa6"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::panelBg",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::horizontalScrollbarStyle",
       "renamedTo": "fa7"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::cardTex",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.UIThemeStyleRender::horizontalScrollbarThumbStyle",
       "renamedTo": "fa8"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::buttonTex",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::panelBg",
       "renamedTo": "fa9"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::hoverTex",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::cardTex",
       "renamedTo": "faa"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::dividerTex",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::buttonTex",
       "renamedTo": "fab"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::checkboxOffTex",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::hoverTex",
       "renamedTo": "fac"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::checkboxOnTex",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::dividerTex",
       "renamedTo": "fad"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::checkboxHoverTex",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::checkboxOffTex",
       "renamedTo": "fae"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::checkboxMarkTex",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::checkboxOnTex",
       "renamedTo": "faf"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::scrollTrackTex",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::checkboxHoverTex",
       "renamedTo": "fag"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::scrollThumbTex",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::checkboxMarkTex",
       "renamedTo": "fah"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::scrollThumbHoverTex",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::scrollTrackTex",
       "renamedTo": "fai"
     },
     {
-      "original": "System.Boolean Insightware.Styles.UIThemeStyleRender::initialized",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::scrollThumbTex",
       "renamedTo": "faj"
     },
     {
-      "original": "System.Collections.Generic.Stack\u00601\u003CUnityEngine.GUIStyle\u003E Insightware.Styles.UIThemeStyleRender::savedVerticalScrollbars",
+      "original": "UnityEngine.Texture2D Insightware.Styles.UIThemeStyleRender::scrollThumbHoverTex",
       "renamedTo": "fak"
     },
     {
-      "original": "System.Collections.Generic.Stack\u00601\u003CUnityEngine.GUIStyle\u003E Insightware.Styles.UIThemeStyleRender::savedVerticalScrollbarThumbs",
+      "original": "System.Boolean Insightware.Styles.UIThemeStyleRender::initialized",
       "renamedTo": "fal"
     },
     {
-      "original": "System.Collections.Generic.Stack\u00601\u003CUnityEngine.GUIStyle\u003E Insightware.Styles.UIThemeStyleRender::savedHorizontalScrollbars",
+      "original": "System.Collections.Generic.Stack\u00601\u003CUnityEngine.GUIStyle\u003E Insightware.Styles.UIThemeStyleRender::savedVerticalScrollbars",
       "renamedTo": "fam"
     },
     {
-      "original": "System.Collections.Generic.Stack\u00601\u003CUnityEngine.GUIStyle\u003E Insightware.Styles.UIThemeStyleRender::savedHorizontalScrollbarThumbs",
+      "original": "System.Collections.Generic.Stack\u00601\u003CUnityEngine.GUIStyle\u003E Insightware.Styles.UIThemeStyleRender::savedVerticalScrollbarThumbs",
       "renamedTo": "fan"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,Insightware.Styles.UIThemeStyleRender/Anim\u003E Insightware.Styles.UIThemeStyleRender::buttonAnims",
+      "original": "System.Collections.Generic.Stack\u00601\u003CUnityEngine.GUIStyle\u003E Insightware.Styles.UIThemeStyleRender::savedHorizontalScrollbars",
       "renamedTo": "fao"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,Insightware.Styles.UIThemeStyleRender/SidebarAnim\u003E Insightware.Styles.UIThemeStyleRender::sidebarAnims",
+      "original": "System.Collections.Generic.Stack\u00601\u003CUnityEngine.GUIStyle\u003E Insightware.Styles.UIThemeStyleRender::savedHorizontalScrollbarThumbs",
       "renamedTo": "fap"
     },
     {
-      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,Insightware.Styles.UIThemeStyleRender/CheckboxAnim\u003E Insightware.Styles.UIThemeStyleRender::checkboxAnims",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,Insightware.Styles.UIThemeStyleRender/Anim\u003E Insightware.Styles.UIThemeStyleRender::buttonAnims",
       "renamedTo": "faq"
     },
     {
-      "original": "System.Single Insightware.Styles.UIThemeStyleRender::panelOpenStartTime",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,Insightware.Styles.UIThemeStyleRender/SidebarAnim\u003E Insightware.Styles.UIThemeStyleRender::sidebarAnims",
       "renamedTo": "far"
     },
     {
-      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::entranceIndex",
+      "original": "System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,Insightware.Styles.UIThemeStyleRender/CheckboxAnim\u003E Insightware.Styles.UIThemeStyleRender::checkboxAnims",
       "renamedTo": "fas"
     },
     {
-      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::entranceFrame",
+      "original": "System.Single Insightware.Styles.UIThemeStyleRender::panelOpenStartTime",
       "renamedTo": "fat"
     },
     {
-      "original": "UnityEngine.EventType Insightware.Styles.UIThemeStyleRender::entrancePassType",
+      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::entranceIndex",
       "renamedTo": "fau"
     },
     {
-      "original": "System.Boolean Insightware.Styles.UIThemeStyleRender::windowMotionInitialized",
+      "original": "System.Int32 Insightware.Styles.UIThemeStyleRender::entranceFrame",
       "renamedTo": "fav"
     },
     {
-      "original": "System.Boolean Insightware.Styles.UIThemeStyleRender::windowMotionTarget",
+      "original": "UnityEngine.EventType Insightware.Styles.UIThemeStyleRender::entrancePassType",
       "renamedTo": "faw"
     },
     {
-      "original": "System.Single Insightware.Styles.UIThemeStyleRender::windowMotion",
+      "original": "System.Boolean Insightware.Styles.UIThemeStyleRender::windowMotionInitialized",
       "renamedTo": "fax"
     },
     {
-      "original": "System.Single Insightware.Styles.UIThemeStyleRender::contentMotion",
+      "original": "System.Boolean Insightware.Styles.UIThemeStyleRender::windowMotionTarget",
       "renamedTo": "fay"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.WatermarkStyle::_background",
+      "original": "System.Single Insightware.Styles.UIThemeStyleRender::windowMotion",
       "renamedTo": "faz"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.WatermarkStyle::_badgeBackground",
+      "original": "System.Single Insightware.Styles.UIThemeStyleRender::contentMotion",
       "renamedTo": "fb0"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.WatermarkStyle::_badgeStyle",
+      "original": "UnityEngine.Texture2D Insightware.Styles.WatermarkStyle::_background",
       "renamedTo": "fb1"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.WatermarkStyle::_brandStyle",
+      "original": "UnityEngine.Texture2D Insightware.Styles.WatermarkStyle::_badgeBackground",
       "renamedTo": "fb2"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.WatermarkStyle::_gameStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.WatermarkStyle::_badgeStyle",
       "renamedTo": "fb3"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.ProductBrandStyle::_fallbackTexture",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.WatermarkStyle::_brandStyle",
       "renamedTo": "fb4"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.ProductBrandStyle::_iconStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.WatermarkStyle::_gameStyle",
       "renamedTo": "fb5"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.SidebarStyle::_backgroundTexture",
+      "original": "UnityEngine.Texture2D Insightware.Styles.ProductBrandStyle::_fallbackTexture",
       "renamedTo": "fb6"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.SidebarStyle::_activeTexture",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.ProductBrandStyle::_iconStyle",
       "renamedTo": "fb7"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.SidebarStyle::_lineTexture",
+      "original": "UnityEngine.Texture2D Insightware.Styles.SidebarStyle::_backgroundTexture",
       "renamedTo": "fb8"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.SidebarStyle::_categoryNormalStyle",
+      "original": "UnityEngine.Texture2D Insightware.Styles.SidebarStyle::_activeTexture",
       "renamedTo": "fb9"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.SidebarStyle::_categoryExpandedStyle",
+      "original": "UnityEngine.Texture2D Insightware.Styles.SidebarStyle::_lineTexture",
       "renamedTo": "fba"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.SidebarStyle::_tabNormalStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.SidebarStyle::_categoryNormalStyle",
       "renamedTo": "fbb"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.SidebarStyle::_tabSelectedStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.SidebarStyle::_categoryExpandedStyle",
       "renamedTo": "fbc"
     },
     {
-      "original": "UnityEngine.Texture2D[] Insightware.Styles.SidebarStyle::_iconTextures",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.SidebarStyle::_tabNormalStyle",
       "renamedTo": "fbd"
     },
     {
-      "original": "UnityEngine.GUIStyle Insightware.Styles.ESPStyleRender::_labelStyle",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.SidebarStyle::_tabSelectedStyle",
       "renamedTo": "fbe"
     },
     {
-      "original": "UnityEngine.Texture2D Insightware.Styles.ESPStyleRender::_bgTexture",
+      "original": "UnityEngine.Texture2D[] Insightware.Styles.SidebarStyle::_iconTextures",
       "renamedTo": "fbf"
     },
     {
-      "original": "System.Int32 Insightware.Styles.ESPStyleRender::_cachedFontSize",
+      "original": "UnityEngine.GUIStyle Insightware.Styles.ESPStyleRender::_labelStyle",
       "renamedTo": "fbg"
     },
     {
-      "original": "UnityEngine.FontStyle Insightware.Styles.ESPStyleRender::_cachedFontStyle",
+      "original": "UnityEngine.Texture2D Insightware.Styles.ESPStyleRender::_bgTexture",
       "renamedTo": "fbh"
     },
     {
-      "original": "UnityEngine.TextAnchor Insightware.Styles.ESPStyleRender::_cachedAlignment",
+      "original": "System.Int32 Insightware.Styles.ESPStyleRender::_cachedFontSize",
       "renamedTo": "fbi"
+    },
+    {
+      "original": "UnityEngine.FontStyle Insightware.Styles.ESPStyleRender::_cachedFontStyle",
+      "renamedTo": "fbj"
+    },
+    {
+      "original": "UnityEngine.TextAnchor Insightware.Styles.ESPStyleRender::_cachedAlignment",
+      "renamedTo": "fbk"
     }
   ],
-  "encryptedStrings": 685,
+  "encryptedStrings": 675,
   "verification": {
     "reloaded": true,
     "success": true,
