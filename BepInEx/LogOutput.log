@@ -155,7 +155,7 @@
 [Info   : Unity Log] Commands Loaded (Chat): 8
 [Info   : Unity Log] Commands Loaded (Debug): 26
 [Info   : Unity Log] [MetaSave] MetaSave.es3 found
-[Info   : Unity Log] [Input Manager] Input layout switched from [] to [00000409].
+[Info   : Unity Log] [Input Manager] Input layout switched from [] to [00000419].
 [Info   : Unity Log] Unity - Player ID: 0sCS7UcUqWJacleMtvSD4FBUvtM2
 [Info   : Unity Log] [CosmeticCompat] assets=557 typeAssets=33
   asset type: CosmeticAsset
@@ -200,14 +200,76 @@
       93f4c1f5-e645-4c08-a819-73c19a5daead
       ShaderVariantAnalytics
   PNG loader: ok
-[Warning: Unity Log] [Perf] cosmetic catalog build (557 entries): 830,5 ms
+[Warning: Unity Log] [Perf] cosmetic catalog build (557 entries): 617,9 ms
 [Info   : Unity Log] [RemoteConfig] New settings loaded this session; update values accordingly.
 [Info   : Unity Log] [NameSpoof] Fake ping serialization hooks installed.
 [Info   : Unity Log] [NameSpoof] Fake ping local display hook installed.
 [Info   : Unity Log] [NameSpoof] AddToStatsManager hook installed.
 [Info   : Unity Log] [NameSpoof] AddToStatsManagerRPC hook installed.
+[Info   : Unity Log] SCC - Passed
 [Info   : Unity Log] leaving photon
 [Info   : Unity Log] Steam: Leaving lobby...
 [Info   : Unity Log] Leave to Main Menu
-[Info   : Unity Log] SCC - Passed
 [Info   : Unity Log] [InputManager] Switch to UI Inputs
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
+[Error  : Unity Log] Cannot set the parent of the GameObject 'Cosmetic Token UI Element Destroy(Clone)' while its new parent 'Cosmetic Token UI' is being destroyed
